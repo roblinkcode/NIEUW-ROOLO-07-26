@@ -833,7 +833,7 @@
       "settings": {
         "display_id": false,
         "visibility": "always-display",
-        "image": "shopify://shop_images/gif_1_vertaald.png",
+        "image": "shopify://shop_images/waterdicht_duits.png",
         "video_autoplay": true,
         "video_loop": true,
         "height": "adapt",
@@ -968,7 +968,7 @@
       "settings": {
         "display_id": false,
         "visibility": "always-display",
-        "image": "shopify://shop_images/ritss.png",
+        "image": "shopify://shop_images/ritssluiting_duits.png",
         "video_autoplay": true,
         "video_loop": true,
         "height": "adapt",
