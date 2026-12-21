@@ -437,7 +437,6 @@
         "enable_mobile_outher_spacing": false,
         "mobile_slides_container_width": 100,
         "mobile_slides_inner_width": 100,
-        "trust_badge": "shopify://shop_images/50_rabatt.png",
         "trust_badge_position": "bottom-right",
         "trust_badge_size": "medium",
         "mobile_padding_top": 0,
@@ -833,7 +832,7 @@
       "settings": {
         "display_id": false,
         "visibility": "always-display",
-        "image": "shopify://shop_images/gif_1_vertaald.png",
+        "image": "shopify://shop_images/waterdicht_duits.png",
         "video_autoplay": true,
         "video_loop": true,
         "height": "adapt",
@@ -968,7 +967,7 @@
       "settings": {
         "display_id": false,
         "visibility": "always-display",
-        "image": "shopify://shop_images/ritss.png",
+        "image": "shopify://shop_images/ritssluiting_duits.png",
         "video_autoplay": true,
         "video_loop": true,
         "height": "adapt",

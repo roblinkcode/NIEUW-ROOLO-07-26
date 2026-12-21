@@ -782,7 +782,7 @@
       "settings": {
         "display_id": false,
         "visibility": "always-display",
-        "image": "shopify://shop_images/gif_1_vertaald.png",
+        "image": "shopify://shop_images/NL_Dog_jacket_waterdicht.png",
         "video_autoplay": true,
         "video_loop": true,
         "height": "adapt",
@@ -917,7 +917,7 @@
       "settings": {
         "display_id": false,
         "visibility": "always-display",
-        "image": "shopify://shop_images/ritss.png",
+        "image": "shopify://shop_images/NL_Dog_jacket_tuigje.png",
         "video_autoplay": true,
         "video_loop": true,
         "height": "adapt",
