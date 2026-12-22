@@ -834,6 +834,7 @@
         "padding_mobile_top": 32,
         "padding_mobile_bottom": 32,
         "show_image": true,
+        "image": "shopify://shop_images/Pawguard_7.png",
         "image_alt": "PawGuard maatafbeelding: circa 137 bij 147 centimeter",
         "image_fallback": "dimensions",
         "eyebrow": "AFMETINGEN & GESCHIKTHEID",
