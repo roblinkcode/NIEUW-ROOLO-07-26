@@ -1,3 +1,4 @@
+/* PawGuard editor deployment: 2026-12-22. */
 (() => {
   const labels = new Map([
     ['Zwart', 'Volledig Zwart'],
