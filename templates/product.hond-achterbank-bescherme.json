@@ -1,6 +1,5 @@
 /*
  * ------------------------------------------------------------
- * PawGuard editor deployment: 2026-12-22, URL schema corrected.
  * IMPORTANT: The contents of this file are auto-generated.
  *
  * This file may be updated by the Shopify admin theme editor
@@ -15,8 +14,8 @@
       "blocks": {
         "e9c7700d-8020-4263-9b68-bdde2669877b": {
           "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {},
-          "disabled": true
+          "disabled": true,
+          "settings": {}
         },
         "title": {
           "type": "pawguard_title",
@@ -88,6 +87,95 @@
             "breaks_captions": "Variant 1 caption, Variant 2 caption, Variant 3 caption",
             "breaks_price_texts": "[price], [price], [price]",
             "breaks_compare_price_texts": "[compare_price], [compare_price], [compare_price]",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "48b7eaf2-2c4d-4d42-a430-ab9107e675d0": {
+          "type": "quantity_selector",
+          "settings": {
+            "full_width_classic": false,
+            "atc_append": "none",
+            "atc_append_heights": "stretch-quantity",
+            "enable_quantity_discounts": false,
+            "style": "normal",
+            "headline": "",
+            "preselected": "option_1",
+            "display_selected_indicator": true,
+            "border_radius": 10,
+            "border_width": 2,
+            "color_scheme": "accent-2",
+            "enable_variant_selectors": true,
+            "enable_variant_selectors_on_quantity_of_1": false,
+            "update_prices": true,
+            "skip_unavailable": false,
+            "full_width_pickers": false,
+            "hide_pickers_overlay": true,
+            "pickers_label": "",
+            "image_width": 70,
+            "space_images": true,
+            "vertical_images_position": "top",
+            "vertical_prices_layout": "vertical",
+            "option_1_quantity": 1,
+            "option_1_badge": "",
+            "option_1_badge_style": "1",
+            "option_1_badge_color": "accent-1",
+            "option_1_label": "1 Jas",
+            "option_1_benefit": "",
+            "option_1_benefit_position": "top",
+            "option_1_benefit_style": "outlined",
+            "option_1_benefit_color": "accent-1",
+            "option_1_caption": "",
+            "option_1_percentage_off_text": "0",
+            "option_1_fixed_amount_off": "0",
+            "option_1_price_text": "[price]",
+            "option_1_compare_price": "compare_price",
+            "option_1_compare_price_text": "[compare_price]",
+            "option_2_quantity": 2,
+            "option_2_badge": "",
+            "option_2_badge_style": "1",
+            "option_2_badge_color": "accent-1",
+            "option_2_label": "2 Jassen",
+            "option_2_benefit": "",
+            "option_2_benefit_position": "top",
+            "option_2_benefit_style": "outlined",
+            "option_2_benefit_color": "accent-1",
+            "option_2_caption": "Je bespaard 10%",
+            "option_2_percentage_off_text": "0",
+            "option_2_fixed_amount_off": "6.95",
+            "option_2_price_text": "[price]",
+            "option_2_compare_price": "price",
+            "option_2_compare_price_text": "[compare_price]",
+            "option_3_quantity": 0,
+            "option_3_badge": "",
+            "option_3_badge_style": "1",
+            "option_3_badge_color": "accent-1",
+            "option_3_label": "3 Jassen",
+            "option_3_benefit": "",
+            "option_3_benefit_position": "top",
+            "option_3_benefit_style": "outlined",
+            "option_3_benefit_color": "accent-1",
+            "option_3_caption": "Je bespaard 20%",
+            "option_3_percentage_off_text": "0",
+            "option_3_fixed_amount_off": "0",
+            "option_3_price_text": "[price]",
+            "option_3_compare_price": "compare_price",
+            "option_3_compare_price_text": "[compare_price]",
+            "option_4_quantity": 0,
+            "option_4_badge": "",
+            "option_4_badge_style": "1",
+            "option_4_badge_color": "accent-1",
+            "option_4_label": "",
+            "option_4_benefit": "",
+            "option_4_benefit_position": "top",
+            "option_4_benefit_style": "outlined",
+            "option_4_benefit_color": "accent-1",
+            "option_4_caption": "You save [amount]",
+            "option_4_percentage_off_text": "0",
+            "option_4_fixed_amount_off": "0",
+            "option_4_price_text": "[price]",
+            "option_4_compare_price": "compare_price",
+            "option_4_compare_price_text": "[compare_price]",
             "margin_top": 15,
             "margin_bottom": 15
           }
@@ -182,95 +270,6 @@
             "margin_top": 0,
             "margin_bottom": 0
           }
-        },
-        "48b7eaf2-2c4d-4d42-a430-ab9107e675d0": {
-          "type": "quantity_selector",
-          "settings": {
-            "full_width_classic": false,
-            "atc_append": "none",
-            "atc_append_heights": "stretch-quantity",
-            "enable_quantity_discounts": false,
-            "style": "normal",
-            "headline": "",
-            "preselected": "option_1",
-            "display_selected_indicator": true,
-            "border_radius": 10,
-            "border_width": 2,
-            "color_scheme": "accent-2",
-            "enable_variant_selectors": true,
-            "enable_variant_selectors_on_quantity_of_1": false,
-            "update_prices": true,
-            "skip_unavailable": false,
-            "full_width_pickers": false,
-            "hide_pickers_overlay": true,
-            "pickers_label": "",
-            "image_width": 70,
-            "space_images": true,
-            "vertical_images_position": "top",
-            "vertical_prices_layout": "vertical",
-            "option_1_quantity": 1,
-            "option_1_badge": "",
-            "option_1_badge_style": "1",
-            "option_1_badge_color": "accent-1",
-            "option_1_label": "1 Jas",
-            "option_1_benefit": "",
-            "option_1_benefit_position": "top",
-            "option_1_benefit_style": "outlined",
-            "option_1_benefit_color": "accent-1",
-            "option_1_caption": "",
-            "option_1_percentage_off_text": "0",
-            "option_1_fixed_amount_off": "0",
-            "option_1_price_text": "[price]",
-            "option_1_compare_price": "compare_price",
-            "option_1_compare_price_text": "[compare_price]",
-            "option_2_quantity": 2,
-            "option_2_badge": "",
-            "option_2_badge_style": "1",
-            "option_2_badge_color": "accent-1",
-            "option_2_label": "2 Jassen",
-            "option_2_benefit": "",
-            "option_2_benefit_position": "top",
-            "option_2_benefit_style": "outlined",
-            "option_2_benefit_color": "accent-1",
-            "option_2_caption": "Je bespaard 10%",
-            "option_2_percentage_off_text": "0",
-            "option_2_fixed_amount_off": "6.95",
-            "option_2_price_text": "[price]",
-            "option_2_compare_price": "price",
-            "option_2_compare_price_text": "[compare_price]",
-            "option_3_quantity": 0,
-            "option_3_badge": "",
-            "option_3_badge_style": "1",
-            "option_3_badge_color": "accent-1",
-            "option_3_label": "3 Jassen",
-            "option_3_benefit": "",
-            "option_3_benefit_position": "top",
-            "option_3_benefit_style": "outlined",
-            "option_3_benefit_color": "accent-1",
-            "option_3_caption": "Je bespaard 20%",
-            "option_3_percentage_off_text": "0",
-            "option_3_fixed_amount_off": "0",
-            "option_3_price_text": "[price]",
-            "option_3_compare_price": "compare_price",
-            "option_3_compare_price_text": "[compare_price]",
-            "option_4_quantity": 0,
-            "option_4_badge": "",
-            "option_4_badge_style": "1",
-            "option_4_badge_color": "accent-1",
-            "option_4_label": "",
-            "option_4_benefit": "",
-            "option_4_benefit_position": "top",
-            "option_4_benefit_style": "outlined",
-            "option_4_benefit_color": "accent-1",
-            "option_4_caption": "You save [amount]",
-            "option_4_percentage_off_text": "0",
-            "option_4_fixed_amount_off": "0",
-            "option_4_price_text": "[price]",
-            "option_4_compare_price": "compare_price",
-            "option_4_compare_price_text": "[compare_price]",
-            "margin_top": 15,
-            "margin_bottom": 15
-          }
         }
       },
       "block_order": [
@@ -338,357 +337,6 @@
         "desktop_padding_bottom": 36
       }
     },
-    "custom_liquid_pW4hN9": {
-      "type": "pawguard-installation",
-      "settings": {
-        "visible": true,
-        "background": "#f8f7f5",
-        "foreground": "#171717",
-        "accent": "#f58220",
-        "accent_text": "#a84700",
-        "padding_top": 56,
-        "padding_bottom": 56,
-        "padding_mobile_top": 32,
-        "padding_mobile_bottom": 32,
-        "show_image": true,
-        "image_alt": "PawGuard bevestigen aan hoofdsteunen, uitvouwen en vastzetten",
-        "image_fallback": "installation",
-        "eyebrow": "KLAAR VOOR DE VOLGENDE RIT",
-        "title": "Eenvoudig te installeren",
-        "note": "PawGuard beschermt de bekleding. Gebruik daarnaast een geschikt veiligheidstuig met autogordel voor je hond.",
-        "body": "<p>Van een lege achterbank naar een comfortabele plek voor je hond.</p>"
-      },
-      "blocks": {
-        "installation_1": {
-          "type": "step",
-          "settings": {
-            "visible": true,
-            "title": "Bevestig aan de hoofdsteunen",
-            "body": "<p>Klik de verstelbare banden vast en stel ze af op je auto.</p>"
-          }
-        },
-        "installation_2": {
-          "type": "step",
-          "settings": {
-            "visible": true,
-            "title": "Vouw uit over de achterbank",
-            "body": "<p>Leg de beschermer over de zitting en rugleuning en breng de zijflappen op hun plek.</p>"
-          }
-        },
-        "installation_3": {
-          "type": "step",
-          "settings": {
-            "visible": true,
-            "title": "Controleer de bevestiging",
-            "body": "<p>Zet de banden vast en houd de gordelopeningen bereikbaar.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "installation_1",
-        "installation_2",
-        "installation_3"
-      ]
-    },
-    "custom_liquid_HYwVcB": {
-      "type": "pawguard-features",
-      "settings": {
-        "visible": true,
-        "background": "#ffffff",
-        "foreground": "#171717",
-        "accent": "#f58220",
-        "accent_text": "#a84700",
-        "padding_top": 56,
-        "padding_bottom": 56,
-        "padding_mobile_top": 32,
-        "padding_mobile_bottom": 32,
-        "eyebrow": "ONTWORPEN VOOR SAMEN OP PAD",
-        "title": "Meer plezier onderweg. Minder vuil in je auto.",
-        "body": "<p>Praktische bescherming voor dagelijkse ritten en avonturen buiten.</p>"
-      },
-      "blocks": {
-        "features_1": {
-          "type": "feature",
-          "settings": {
-            "visible": true,
-            "title": "Bescherming rondom",
-            "body": "<p>Bedekt de zitting, rugleuning en zijkanten. Helpt hondenharen, vuil en krassen van je bekleding te houden.</p>",
-            "show_image": true,
-            "image_fallback": "protection",
-            "image_alt": "PawGuard met bescherming voor zitting, rugleuning en zijflappen"
-          }
-        },
-        "features_2": {
-          "type": "feature",
-          "settings": {
-            "visible": true,
-            "title": "Voor natte poten",
-            "body": "<p>De waterdichte Oxford-stof beschermt je achterbank tegen vocht, natte poten en modder. Neem vuil na de rit eenvoudig af.</p>",
-            "show_image": true,
-            "image_fallback": "water",
-            "image_alt": "Waterdruppels op de waterdichte quilted Oxford-stof"
-          }
-        },
-        "features_3": {
-          "type": "feature",
-          "settings": {
-            "visible": true,
-            "title": "Snel weer schoon",
-            "body": "<p>Verwijder losse haren met een kledingroller of stofzuiger. Gebruik een vochtige doek voor vuil.</p>",
-            "show_image": true,
-            "image_fallback": "cleaning",
-            "image_alt": "PawGuard reinigen met doek, stofzuiger of kledingroller"
-          }
-        },
-        "features_4": {
-          "type": "feature",
-          "settings": {
-            "visible": true,
-            "title": "Een comfortabele plek",
-            "body": "<p>De quilted afwerking biedt je hond een prettige ondergrond tijdens de rit.</p>",
-            "show_image": true,
-            "image_fallback": "orange-trim",
-            "image_alt": "Quilted zwarte achterbankbeschermer met oranje rand"
-          }
-        }
-      },
-      "block_order": [
-        "features_1",
-        "features_2",
-        "features_3",
-        "features_4"
-      ]
-    },
-    "custom_liquid_L7NmrT": {
-      "type": "pawguard-story",
-      "settings": {
-        "visible": true,
-        "background": "#f8f7f5",
-        "foreground": "#171717",
-        "accent": "#f58220",
-        "accent_text": "#a84700",
-        "padding_top": 56,
-        "padding_bottom": 56,
-        "padding_mobile_top": 32,
-        "padding_mobile_bottom": 32,
-        "show_image": true,
-        "image_alt": "Vergelijking van een vuile achterbank en een achterbank met PawGuard",
-        "image_fallback": "comparison",
-        "eyebrow": "ROOLO PAWGUARD",
-        "title": "Laat het avontuur buiten. Houd je auto verzorgd.",
-        "body": "<p>Na een wandeling neem je je hond graag mee naar huis. De haren, modder en natte poten liever niet op je bekleding.</p>",
-        "link_text": "Kies jouw uitvoering",
-        "link": "#pawguard-page",
-        "link_icon": "↑"
-      },
-      "blocks": {
-        "story_1": {
-          "type": "benefit",
-          "settings": {
-            "visible": true,
-            "text": "Een extra beschermlaag tussen je hond en de achterbank",
-            "icon": "✓"
-          }
-        },
-        "story_2": {
-          "type": "benefit",
-          "settings": {
-            "visible": true,
-            "text": "Zijflappen helpen ook de zijkanten af te schermen",
-            "icon": "✓"
-          }
-        },
-        "story_3": {
-          "type": "benefit",
-          "settings": {
-            "visible": true,
-            "text": "Eenvoudig af te nemen voor de volgende rit",
-            "icon": "✓"
-          }
-        }
-      },
-      "block_order": [
-        "story_1",
-        "story_2",
-        "story_3"
-      ]
-    },
-    "custom_liquid_c3dMgq": {
-      "type": "pawguard-dimensions",
-      "settings": {
-        "visible": true,
-        "background": "#ffffff",
-        "foreground": "#171717",
-        "accent": "#f58220",
-        "accent_text": "#a84700",
-        "padding_top": 56,
-        "padding_bottom": 56,
-        "padding_mobile_top": 32,
-        "padding_mobile_bottom": 32,
-        "show_image": true,
-        "image_alt": "PawGuard maatafbeelding: circa 137 bij 147 centimeter",
-        "image_fallback": "dimensions",
-        "eyebrow": "AFMETINGEN & GESCHIKTHEID",
-        "title": "Past PawGuard in jouw auto? Grote kans van wel!",
-        "note": "Controleer bij een afwijkende achterbankindeling voor de zekerheid de afmetingen.",
-        "body": "<p>Of je nu in een compacte stadsauto, sedan, stationwagen of SUV rijdt: ROOLO PawGuard is ontworpen voor vrijwel iedere achterbank. Dankzij de flexibele vorm en verstelbare bevestigingsbanden pas je de bescherming eenvoudig aan jouw auto aan.</p>",
-        "body_2": "<p><strong>Afmetingen: ca. 137 × 147 cm</strong></p>"
-      },
-      "blocks": {
-        "dimensions_1": {
-          "type": "benefit",
-          "settings": {
-            "visible": true,
-            "text": "Geschikt voor vrijwel alle gangbare auto's",
-            "icon": "✓"
-          }
-        },
-        "dimensions_2": {
-          "type": "benefit",
-          "settings": {
-            "visible": true,
-            "text": "Verstelbare bevestiging voor een goede pasvorm",
-            "icon": "✓"
-          }
-        },
-        "dimensions_3": {
-          "type": "benefit",
-          "settings": {
-            "visible": true,
-            "text": "Beschermt de zitting, rugleuning en zijkanten",
-            "icon": "✓"
-          }
-        }
-      },
-      "block_order": [
-        "dimensions_1",
-        "dimensions_2",
-        "dimensions_3"
-      ]
-    },
-    "custom_liquid_j3t8Ac": {
-      "type": "pawguard-faq",
-      "settings": {
-        "visible": true,
-        "background": "#f8f7f5",
-        "foreground": "#171717",
-        "accent": "#f58220",
-        "accent_text": "#a84700",
-        "padding_top": 56,
-        "padding_bottom": 56,
-        "padding_mobile_top": 32,
-        "padding_mobile_bottom": 32,
-        "eyebrow": "VEELGESTELDE VRAGEN",
-        "title": "Alles over ROOLO PawGuard"
-      },
-      "blocks": {
-        "faq_1": {
-          "type": "question",
-          "settings": {
-            "visible": true,
-            "title": "Is PawGuard waterdicht?",
-            "body": "<p>Ja. De leverancier omschrijft PawGuard als een waterdichte achterbankbeschermer. De Oxford-stof beschermt je bekleding tegen vocht, natte poten en modder. Neem vuil na gebruik af en laat de beschermer goed drogen.</p>",
-            "show_colors": false
-          }
-        },
-        "faq_2": {
-          "type": "question",
-          "settings": {
-            "visible": true,
-            "title": "Past PawGuard in iedere auto?",
-            "body": "<p>PawGuard is ontworpen voor vrijwel alle gangbare auto’s, van compacte stadsauto tot stationwagen en SUV. De flexibele vorm en verstelbare banden maken de pasvorm eenvoudig aanpasbaar. Afmetingen: ca. 137 × 147 cm. Controleer bij een afwijkende achterbankindeling voor de zekerheid de afmetingen.</p>",
-            "show_colors": false
-          }
-        },
-        "faq_3": {
-          "type": "question",
-          "settings": {
-            "visible": true,
-            "title": "Welke delen van de auto worden beschermd?",
-            "body": "<p>PawGuard bedekt de zitting en rugleuning van de achterbank. De zijflappen helpen de zijkanten te beschermen tegen vuil en krassen.</p>",
-            "show_colors": false
-          }
-        },
-        "faq_4": {
-          "type": "question",
-          "settings": {
-            "visible": true,
-            "title": "Hoe maak ik PawGuard schoon?",
-            "body": "<p>Verwijder losse haren en vuil met een stofzuiger of kledingroller. Neem de stof af met een vochtige doek en laat volledig drogen. Volg het onderhoudslabel; machinewas is niet bevestigd.</p>",
-            "show_colors": false
-          }
-        },
-        "faq_5": {
-          "type": "question",
-          "settings": {
-            "visible": true,
-            "title": "Welke uitvoeringen zijn er?",
-            "body": "<p>Volledig Zwart, Zwart / Oranje Rand en Zwart / Oranje Bevestigingen. Kies bovenaan de uitvoering die bij jouw auto past.</p>",
-            "show_colors": true,
-            "image_1_fallback": "black",
-            "image_1_alt": "Volledig Zwart",
-            "show_image_1": true,
-            "caption_1": "Volledig Zwart",
-            "image_2_fallback": "orange-trim",
-            "image_2_alt": "Zwart / Oranje Rand",
-            "show_image_2": true,
-            "caption_2": "Zwart / Oranje Rand",
-            "image_3_fallback": "orange-fixings",
-            "image_3_alt": "Zwart / Oranje Bevestigingen",
-            "show_image_3": true,
-            "caption_3": "Zwart / Oranje Bevestigingen"
-          }
-        },
-        "faq_6": {
-          "type": "question",
-          "settings": {
-            "visible": true,
-            "title": "Kan ik de autogordels blijven gebruiken?",
-            "body": "<p>De beschermer heeft gordelopeningen. Controleer of die aansluiten op jouw auto. PawGuard vervangt geen veiligheidstuig of autogordel voor je hond.</p>",
-            "show_colors": false
-          }
-        },
-        "faq_7": {
-          "type": "question",
-          "settings": {
-            "visible": true,
-            "title": "Hoe zit het met verzending en retourneren?",
-            "body": "<p><a href=\"/policies/shipping-policy\">Bekijk ons verzendbeleid</a>. <a href=\"/policies/refund-policy\">Lees de voorwaarden voor retourneren</a>. Neem bij vragen <a href=\"/pages/contact\">contact met ons op</a>.</p>",
-            "show_colors": false
-          }
-        }
-      },
-      "block_order": [
-        "faq_1",
-        "faq_2",
-        "faq_3",
-        "faq_4",
-        "faq_5",
-        "faq_6",
-        "faq_7"
-      ]
-    },
-    "1694520940915c1b12": {
-      "type": "apps",
-      "blocks": {
-        "0eb9aa84-d0ef-49a2-bc40-9002dcad3f09": {
-          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "max_width": 1200,
-            "show_shop_reviews": false,
-            "empty_state": "empty_widget"
-          }
-        }
-      },
-      "block_order": [
-        "0eb9aa84-d0ef-49a2-bc40-9002dcad3f09"
-      ],
-      "settings": {
-        "display_id": false,
-        "include_margins": true
-      },
-      "disabled": true
-    },
     "ss_product_vidoes_LxY7bB": {
       "type": "ss-product-vidoes",
       "blocks": {
@@ -725,6 +373,7 @@
         "video_cMfP3p",
         "video_aXUfc4"
       ],
+      "disabled": true,
       "name": "SS - Product videos",
       "settings": {
         "videos_position": "above_description",
@@ -839,13 +488,559 @@
         "padding_horizontal_mobile": 0,
         "border_thickness": 0,
         "lazy": true
+      }
+    },
+    "facebook_testimonials_QcFb8V": {
+      "type": "facebook-testimonials",
+      "blocks": {
+        "column_zFHChN": {
+          "type": "column",
+          "settings": {
+            "post_author": "Lisa",
+            "post_author_avatar": "shopify://shop_images/Scherm_afbeelding_2025-10-01_om_22.37.21.png",
+            "post_author_verified": false,
+            "post_time": "",
+            "post_text": "<p>Mijn hondje heeft het eindelijk niet meer koud tijdens het wandelen! 💕<br/><br/>De stof is superzacht en houdt haar echt goed warm.<br/>#DogJacket #Roolo</p>",
+            "post_image": "shopify://shop_images/review_foto_groen.jpg",
+            "post_reactions": "like, love, care",
+            "post_reactions_text": "22",
+            "post_comments_text": "3 Comments",
+            "comment_1_author": "Comment author",
+            "comment_1_author_verified": false,
+            "comment_1_time": "2h ago",
+            "comment_1_text": "",
+            "comment_2_author": "Comment author",
+            "comment_2_author_verified": false,
+            "comment_2_time": "3h ago",
+            "comment_2_text": ""
+          }
+        },
+        "column_WM3mEt": {
+          "type": "column",
+          "settings": {
+            "post_author": "Bjorn",
+            "post_author_avatar": "shopify://shop_images/Scherm_afbeelding_2025-10-01_om_22.44.44.png",
+            "post_author_verified": false,
+            "post_time": "",
+            "post_text": "<p>Ik heb de jas gekocht voor onze pup, zit perfect en houdt hem echt warm.<br/><br/>Zeker nu in de herfst is het ideaal voor tijdens het wandelen! 🐾</p>",
+            "post_image": "shopify://shop_images/review_puppy.jpg",
+            "post_reactions": "like, love, care",
+            "post_reactions_text": "8",
+            "post_comments_text": "2 Comments",
+            "comment_1_author": "Comment author",
+            "comment_1_author_verified": false,
+            "comment_1_time": "2h ago",
+            "comment_1_text": "",
+            "comment_2_author": "Comment author",
+            "comment_2_author_verified": false,
+            "comment_2_time": "3h ago",
+            "comment_2_text": ""
+          }
+        },
+        "column_ahn9yc": {
+          "type": "column",
+          "settings": {
+            "post_author": "Julia",
+            "post_author_avatar": "shopify://shop_images/Scherm_afbeelding_2025-10-01_om_22.28.12.png",
+            "post_author_verified": false,
+            "post_time": "",
+            "post_text": "<p>Ik twijfelde eerst over de maat, maar hij past perfect!<br/><br/>Ziet er zo schattig uit en is makkelijk aan te trekken. 🐶</p>",
+            "post_image": "shopify://shop_images/review_nog_een.jpg",
+            "post_reactions": "like, love, care",
+            "post_reactions_text": "19",
+            "post_comments_text": "1 Comment",
+            "comment_1_author": "Comment author",
+            "comment_1_author_verified": false,
+            "comment_1_time": "2h ago",
+            "comment_1_text": "",
+            "comment_2_author": "Comment author",
+            "comment_2_author_verified": false,
+            "comment_2_time": "3h ago",
+            "comment_2_text": ""
+          }
+        }
       },
-      "disabled": true
+      "block_order": [
+        "column_zFHChN",
+        "column_WM3mEt",
+        "column_ahn9yc"
+      ],
+      "name": "Facebook testimonials",
+      "settings": {
+        "display_id": false,
+        "visibility": "always-display",
+        "title": "🐕 Ervaringen uit de Roolo-community",
+        "title_highlight_color": "#000000",
+        "heading_size": "h2",
+        "text": "",
+        "color_scheme": "background-2",
+        "type": "slide",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "arrows_color_scheme": "inverse",
+        "transparent_arrows": true,
+        "dots_color_scheme": "inverse",
+        "desktop_full_page": false,
+        "columns_desktop": 3,
+        "slider_desktop": false,
+        "per_move_desktop": 1,
+        "desktop_spacing": 24,
+        "desktop_side_padding": 0,
+        "desktop_padding_calc": true,
+        "desktop_adaptive_height": false,
+        "desktop_dots_position": "under",
+        "desktop_arrows_position": "sides",
+        "slider_mobile": true,
+        "enable_mobile_preview": false,
+        "mobile_adaptive_height": false,
+        "mobile_dots_position": "under",
+        "mobile_arrows_position": "under",
+        "post_bg_color": "#ffffff",
+        "post_text_color": "#101010",
+        "comments_bg_color": "#f0f2f5",
+        "separators_color": "#a4b0be",
+        "post_border_color": "#dfdfdf",
+        "border_width": 1,
+        "like_label": "Like",
+        "comment_label": "Comment",
+        "reply_label": "Reply",
+        "share_label": "Share",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_colors_background": "#f3f3f3",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39"
+      }
+    },
+    "custom_liquid_pW4hN9": {
+      "type": "pawguard-installation",
+      "blocks": {
+        "installation_1": {
+          "type": "step",
+          "settings": {
+            "visible": true,
+            "title": "Bevestig aan de hoofdsteunen",
+            "body": "<p>Klik de verstelbare banden vast en stel ze af op je auto.</p>"
+          }
+        },
+        "installation_2": {
+          "type": "step",
+          "settings": {
+            "visible": true,
+            "title": "Vouw uit over de achterbank",
+            "body": "<p>Leg de beschermer over de zitting en rugleuning en breng de zijflappen op hun plek.</p>"
+          }
+        },
+        "installation_3": {
+          "type": "step",
+          "settings": {
+            "visible": true,
+            "title": "Controleer de bevestiging",
+            "body": "<p>Zet de banden vast en houd de gordelopeningen bereikbaar.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "installation_1",
+        "installation_2",
+        "installation_3"
+      ],
+      "settings": {
+        "visible": true,
+        "background": "#f8f7f5",
+        "foreground": "#171717",
+        "accent": "#f58220",
+        "accent_text": "#a84700",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "padding_mobile_top": 32,
+        "padding_mobile_bottom": 32,
+        "show_image": true,
+        "image_alt": "PawGuard bevestigen aan hoofdsteunen, uitvouwen en vastzetten",
+        "image_fallback": "installation",
+        "eyebrow": "KLAAR VOOR DE VOLGENDE RIT",
+        "title": "Eenvoudig te installeren",
+        "note": "PawGuard beschermt de bekleding. Gebruik daarnaast een geschikt veiligheidstuig met autogordel voor je hond.",
+        "body": "<p>Van een lege achterbank naar een comfortabele plek voor je hond.</p>"
+      }
+    },
+    "custom_liquid_HYwVcB": {
+      "type": "pawguard-features",
+      "blocks": {
+        "features_1": {
+          "type": "feature",
+          "settings": {
+            "visible": true,
+            "title": "Bescherming rondom",
+            "body": "<p>Bedekt de zitting, rugleuning en zijkanten. Helpt hondenharen, vuil en krassen van je bekleding te houden.</p>",
+            "show_image": true,
+            "image_alt": "PawGuard met bescherming voor zitting, rugleuning en zijflappen",
+            "image_fallback": "protection"
+          }
+        },
+        "features_2": {
+          "type": "feature",
+          "settings": {
+            "visible": true,
+            "title": "Voor natte poten",
+            "body": "<p>De waterdichte Oxford-stof beschermt je achterbank tegen vocht, natte poten en modder. Neem vuil na de rit eenvoudig af.</p>",
+            "show_image": true,
+            "image_alt": "Waterdruppels op de waterdichte quilted Oxford-stof",
+            "image_fallback": "water"
+          }
+        },
+        "features_3": {
+          "type": "feature",
+          "settings": {
+            "visible": true,
+            "title": "Snel weer schoon",
+            "body": "<p>Verwijder losse haren met een kledingroller of stofzuiger. Gebruik een vochtige doek voor vuil.</p>",
+            "show_image": true,
+            "image_alt": "PawGuard reinigen met doek, stofzuiger of kledingroller",
+            "image_fallback": "cleaning"
+          }
+        },
+        "features_4": {
+          "type": "feature",
+          "settings": {
+            "visible": true,
+            "title": "Een comfortabele plek",
+            "body": "<p>De quilted afwerking biedt je hond een prettige ondergrond tijdens de rit.</p>",
+            "show_image": true,
+            "image_alt": "Quilted zwarte achterbankbeschermer met oranje rand",
+            "image_fallback": "orange-trim"
+          }
+        }
+      },
+      "block_order": [
+        "features_1",
+        "features_2",
+        "features_3",
+        "features_4"
+      ],
+      "settings": {
+        "visible": true,
+        "background": "#ffffff",
+        "foreground": "#171717",
+        "accent": "#f58220",
+        "accent_text": "#a84700",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "padding_mobile_top": 32,
+        "padding_mobile_bottom": 32,
+        "eyebrow": "ONTWORPEN VOOR SAMEN OP PAD",
+        "title": "Meer plezier onderweg. Minder vuil in je auto.",
+        "body": "<p>Praktische bescherming voor dagelijkse ritten en avonturen buiten.</p>"
+      }
+    },
+    "custom_liquid_L7NmrT": {
+      "type": "pawguard-story",
+      "blocks": {
+        "story_1": {
+          "type": "benefit",
+          "settings": {
+            "visible": true,
+            "text": "Een extra beschermlaag tussen je hond en de achterbank",
+            "icon": "✓"
+          }
+        },
+        "story_2": {
+          "type": "benefit",
+          "settings": {
+            "visible": true,
+            "text": "Zijflappen helpen ook de zijkanten af te schermen",
+            "icon": "✓"
+          }
+        },
+        "story_3": {
+          "type": "benefit",
+          "settings": {
+            "visible": true,
+            "text": "Eenvoudig af te nemen voor de volgende rit",
+            "icon": "✓"
+          }
+        }
+      },
+      "block_order": [
+        "story_1",
+        "story_2",
+        "story_3"
+      ],
+      "settings": {
+        "visible": true,
+        "background": "#f8f7f5",
+        "foreground": "#171717",
+        "accent": "#f58220",
+        "accent_text": "#a84700",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "padding_mobile_top": 32,
+        "padding_mobile_bottom": 32,
+        "show_image": true,
+        "image_alt": "Vergelijking van een vuile achterbank en een achterbank met PawGuard",
+        "image_fallback": "comparison",
+        "eyebrow": "ROOLO PAWGUARD",
+        "title": "Laat het avontuur buiten. Houd je auto verzorgd.",
+        "body": "<p>Na een wandeling neem je je hond graag mee naar huis. De haren, modder en natte poten liever niet op je bekleding.</p>",
+        "link_text": "Kies jouw uitvoering",
+        "link": "#pawguard-page",
+        "link_icon": "↑"
+      }
+    },
+    "custom_liquid_c3dMgq": {
+      "type": "pawguard-dimensions",
+      "blocks": {
+        "dimensions_1": {
+          "type": "benefit",
+          "settings": {
+            "visible": true,
+            "text": "Geschikt voor vrijwel alle gangbare auto's",
+            "icon": "✓"
+          }
+        },
+        "dimensions_2": {
+          "type": "benefit",
+          "settings": {
+            "visible": true,
+            "text": "Verstelbare bevestiging voor een goede pasvorm",
+            "icon": "✓"
+          }
+        },
+        "dimensions_3": {
+          "type": "benefit",
+          "settings": {
+            "visible": true,
+            "text": "Beschermt de zitting, rugleuning en zijkanten",
+            "icon": "✓"
+          }
+        }
+      },
+      "block_order": [
+        "dimensions_1",
+        "dimensions_2",
+        "dimensions_3"
+      ],
+      "settings": {
+        "visible": true,
+        "background": "#ffffff",
+        "foreground": "#171717",
+        "accent": "#f58220",
+        "accent_text": "#a84700",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "padding_mobile_top": 32,
+        "padding_mobile_bottom": 32,
+        "show_image": true,
+        "image_alt": "PawGuard maatafbeelding: circa 137 bij 147 centimeter",
+        "image_fallback": "dimensions",
+        "eyebrow": "AFMETINGEN & GESCHIKTHEID",
+        "title": "Past PawGuard in jouw auto? Grote kans van wel!",
+        "note": "Controleer bij een afwijkende achterbankindeling voor de zekerheid de afmetingen.",
+        "body": "<p>Of je nu in een compacte stadsauto, sedan, stationwagen of SUV rijdt: ROOLO PawGuard is ontworpen voor vrijwel iedere achterbank. Dankzij de flexibele vorm en verstelbare bevestigingsbanden pas je de bescherming eenvoudig aan jouw auto aan.</p>",
+        "body_2": "<p><strong>Afmetingen: ca. 137 × 147 cm</strong></p>"
+      }
+    },
+    "custom_liquid_j3t8Ac": {
+      "type": "pawguard-faq",
+      "blocks": {
+        "faq_1": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Is PawGuard waterdicht?",
+            "body": "<p>Ja. De leverancier omschrijft PawGuard als een waterdichte achterbankbeschermer. De Oxford-stof beschermt je bekleding tegen vocht, natte poten en modder. Neem vuil na gebruik af en laat de beschermer goed drogen.</p>",
+            "show_colors": false,
+            "show_image_1": true,
+            "image_1_alt": "",
+            "image_1_fallback": "none",
+            "caption_1": "",
+            "show_image_2": true,
+            "image_2_alt": "",
+            "image_2_fallback": "none",
+            "caption_2": "",
+            "show_image_3": true,
+            "image_3_alt": "",
+            "image_3_fallback": "none",
+            "caption_3": ""
+          }
+        },
+        "faq_2": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Past PawGuard in iedere auto?",
+            "body": "<p>PawGuard is ontworpen voor vrijwel alle gangbare auto’s, van compacte stadsauto tot stationwagen en SUV. De flexibele vorm en verstelbare banden maken de pasvorm eenvoudig aanpasbaar. Afmetingen: ca. 137 × 147 cm. Controleer bij een afwijkende achterbankindeling voor de zekerheid de afmetingen.</p>",
+            "show_colors": false,
+            "show_image_1": true,
+            "image_1_alt": "",
+            "image_1_fallback": "none",
+            "caption_1": "",
+            "show_image_2": true,
+            "image_2_alt": "",
+            "image_2_fallback": "none",
+            "caption_2": "",
+            "show_image_3": true,
+            "image_3_alt": "",
+            "image_3_fallback": "none",
+            "caption_3": ""
+          }
+        },
+        "faq_3": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Welke delen van de auto worden beschermd?",
+            "body": "<p>PawGuard bedekt de zitting en rugleuning van de achterbank. De zijflappen helpen de zijkanten te beschermen tegen vuil en krassen.</p>",
+            "show_colors": false,
+            "show_image_1": true,
+            "image_1_alt": "",
+            "image_1_fallback": "none",
+            "caption_1": "",
+            "show_image_2": true,
+            "image_2_alt": "",
+            "image_2_fallback": "none",
+            "caption_2": "",
+            "show_image_3": true,
+            "image_3_alt": "",
+            "image_3_fallback": "none",
+            "caption_3": ""
+          }
+        },
+        "faq_4": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Hoe maak ik PawGuard schoon?",
+            "body": "<p>Verwijder losse haren en vuil met een stofzuiger of kledingroller. Neem de stof af met een vochtige doek en laat volledig drogen. Volg het onderhoudslabel; machinewas is niet bevestigd.</p>",
+            "show_colors": false,
+            "show_image_1": true,
+            "image_1_alt": "",
+            "image_1_fallback": "none",
+            "caption_1": "",
+            "show_image_2": true,
+            "image_2_alt": "",
+            "image_2_fallback": "none",
+            "caption_2": "",
+            "show_image_3": true,
+            "image_3_alt": "",
+            "image_3_fallback": "none",
+            "caption_3": ""
+          }
+        },
+        "faq_5": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Welke uitvoeringen zijn er?",
+            "body": "<p>Volledig Zwart, Zwart / Oranje Rand en Zwart / Oranje Bevestigingen. Kies bovenaan de uitvoering die bij jouw auto past.</p>",
+            "show_colors": true,
+            "show_image_1": true,
+            "image_1_alt": "Volledig Zwart",
+            "image_1_fallback": "black",
+            "caption_1": "Volledig Zwart",
+            "show_image_2": true,
+            "image_2_alt": "Zwart / Oranje Rand",
+            "image_2_fallback": "orange-trim",
+            "caption_2": "Zwart / Oranje Rand",
+            "show_image_3": true,
+            "image_3_alt": "Zwart / Oranje Bevestigingen",
+            "image_3_fallback": "orange-fixings",
+            "caption_3": "Zwart / Oranje Bevestigingen"
+          }
+        },
+        "faq_6": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Kan ik de autogordels blijven gebruiken?",
+            "body": "<p>De beschermer heeft gordelopeningen. Controleer of die aansluiten op jouw auto. PawGuard vervangt geen veiligheidstuig of autogordel voor je hond.</p>",
+            "show_colors": false,
+            "show_image_1": true,
+            "image_1_alt": "",
+            "image_1_fallback": "none",
+            "caption_1": "",
+            "show_image_2": true,
+            "image_2_alt": "",
+            "image_2_fallback": "none",
+            "caption_2": "",
+            "show_image_3": true,
+            "image_3_alt": "",
+            "image_3_fallback": "none",
+            "caption_3": ""
+          }
+        },
+        "faq_7": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Hoe zit het met verzending en retourneren?",
+            "body": "<p><a href=\"/policies/shipping-policy\">Bekijk ons verzendbeleid</a>. <a href=\"/policies/refund-policy\">Lees de voorwaarden voor retourneren</a>. Neem bij vragen <a href=\"/pages/contact\">contact met ons op</a>.</p>",
+            "show_colors": false,
+            "show_image_1": true,
+            "image_1_alt": "",
+            "image_1_fallback": "none",
+            "caption_1": "",
+            "show_image_2": true,
+            "image_2_alt": "",
+            "image_2_fallback": "none",
+            "caption_2": "",
+            "show_image_3": true,
+            "image_3_alt": "",
+            "image_3_fallback": "none",
+            "caption_3": ""
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "faq_6",
+        "faq_7"
+      ],
+      "settings": {
+        "visible": true,
+        "background": "#f8f7f5",
+        "foreground": "#171717",
+        "accent": "#f58220",
+        "accent_text": "#a84700",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "padding_mobile_top": 32,
+        "padding_mobile_bottom": 32,
+        "eyebrow": "VEELGESTELDE VRAGEN",
+        "title": "Alles over ROOLO PawGuard"
+      }
+    },
+    "1694520940915c1b12": {
+      "type": "apps",
+      "blocks": {
+        "0eb9aa84-d0ef-49a2-bc40-9002dcad3f09": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "0eb9aa84-d0ef-49a2-bc40-9002dcad3f09"
+      ],
+      "disabled": true,
+      "settings": {
+        "display_id": false,
+        "include_margins": true
+      }
     }
   },
   "order": [
     "main",
     "ss_product_vidoes_LxY7bB",
+    "facebook_testimonials_QcFb8V",
     "custom_liquid_pW4hN9",
     "custom_liquid_HYwVcB",
     "custom_liquid_L7NmrT",
