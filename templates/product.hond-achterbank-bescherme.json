@@ -557,12 +557,34 @@
             "comment_2_time": "3h ago",
             "comment_2_text": ""
           }
+        },
+        "column_nekkAJ": {
+          "type": "column",
+          "settings": {
+            "post_author": "Sanne",
+            "post_author_verified": false,
+            "post_time": "",
+            "post_text": "<p>Sinds we de PawGuard hebben, eindelijk geen hondenharen meer op de achterbank! 😍 Onze teckel ligt heerlijk, de deken is makkelijk te installeren en voelt stevig aan. Echt een aanrader voor hondenbaasjes! 🐾</p>",
+            "post_video": "shopify://files/videos/video review pawguard.mov",
+            "post_reactions": "like, love, care",
+            "post_reactions_text": "138",
+            "post_comments_text": "16 Comments",
+            "comment_1_author": "Comment author",
+            "comment_1_author_verified": false,
+            "comment_1_time": "2h ago",
+            "comment_1_text": "",
+            "comment_2_author": "Comment author",
+            "comment_2_author_verified": false,
+            "comment_2_time": "3h ago",
+            "comment_2_text": ""
+          }
         }
       },
       "block_order": [
         "column_zFHChN",
         "column_WM3mEt",
-        "column_ahn9yc"
+        "column_ahn9yc",
+        "column_nekkAJ"
       ],
       "name": "Facebook testimonials",
       "settings": {
@@ -581,7 +603,7 @@
         "dots_color_scheme": "inverse",
         "desktop_full_page": false,
         "columns_desktop": 3,
-        "slider_desktop": false,
+        "slider_desktop": true,
         "per_move_desktop": 1,
         "desktop_spacing": 24,
         "desktop_side_padding": 0,
@@ -606,7 +628,7 @@
         "share_label": "Share",
         "padding_top": 20,
         "padding_bottom": 20,
-        "custom_colors_background": "#FFFFFF",
+        "custom_colors_background": "#ffffff",
         "custom_gradient_background": "",
         "custom_colors_text": "#2e2a39"
       }
@@ -646,7 +668,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#FFFFFF",
+        "background": "#ffffff",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
@@ -726,7 +748,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#F8F7F5",
+        "background": "#f8f7f5",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
@@ -827,7 +849,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#F8F7F5",
+        "background": "#f8f7f5",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
