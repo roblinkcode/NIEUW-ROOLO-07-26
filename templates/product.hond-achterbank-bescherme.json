@@ -497,6 +497,7 @@
           "type": "column",
           "settings": {
             "post_author": "Monique",
+            "post_author_avatar": "shopify://shop_images/Selfie_in_de_regenachtige_auto.png",
             "post_author_verified": false,
             "post_time": "",
             "post_text": "<p>Zo blij met onze nieuwe PawGuard! 🐶 Eindelijk kan mijn hond overal mee naartoe zonder dat ik daarna mijn hele achterbank moet schoonmaken. Had ik veel eerder moeten hebben! 😂❤️</p>",
@@ -517,7 +518,8 @@
         "column_WM3mEt": {
           "type": "column",
           "settings": {
-            "post_author": "Bjorn",
+            "post_author": "Timo",
+            "post_author_avatar": "shopify://shop_images/ChatGPT-afbeelding_23_dec_2026_06_30_03-1.png",
             "post_author_verified": false,
             "post_time": "",
             "post_text": "<p>Vandaag de PawGuard van Roolo binnengekregen en meteen in de auto geplaatst. Past mooi en was zo geïnstalleerd! 👌 Geen gedoe meer met modder en hondenharen op de achterbank.</p>",
@@ -538,8 +540,8 @@
         "column_ahn9yc": {
           "type": "column",
           "settings": {
-            "post_author": "Julia",
-            "post_author_avatar": "shopify://shop_images/Scherm_afbeelding_2025-10-01_om_22.28.12.png",
+            "post_author": "Elisa",
+            "post_author_avatar": "shopify://shop_images/ChatGPT-afbeelding_23_dec_2026_06_30_03-2.png",
             "post_author_verified": false,
             "post_time": "",
             "post_text": "<p>Volgens mij is Hoby helemaal tevreden met zijn nieuwe plekje in de auto! 😂🐾 Lekker mee naar het bos zonder dat mijn achterbank er daarna uitziet als een modderpoel. Heel blij mee! ❤️</p>",
@@ -780,6 +782,7 @@
         "padding_mobile_top": 32,
         "padding_mobile_bottom": 32,
         "show_image": true,
+        "image": "shopify://shop_images/PawGuard__Schone_stoelen_blije_hond.png",
         "image_alt": "Vergelijking van een vuile achterbank en een achterbank met PawGuard",
         "image_fallback": "comparison",
         "eyebrow": "ROOLO PAWGUARD",
