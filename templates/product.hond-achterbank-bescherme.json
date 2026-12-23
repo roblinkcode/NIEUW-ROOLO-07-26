@@ -492,6 +492,28 @@
     "facebook_testimonials_QcFb8V": {
       "type": "facebook-testimonials",
       "blocks": {
+        "column_ahn9yc": {
+          "type": "column",
+          "settings": {
+            "post_author": "Elisa",
+            "post_author_avatar": "shopify://shop_images/ChatGPT-afbeelding_23_dec_2026_06_30_03-2.png",
+            "post_author_verified": false,
+            "post_time": "",
+            "post_text": "<p>Volgens mij is Hoby helemaal tevreden met zijn nieuwe plekje in de auto! 😂🐾 Lekker mee naar het bos zonder dat mijn achterbank er daarna uitziet als een modderpoel. Heel blij mee! ❤️</p>",
+            "post_image": "shopify://shop_images/review_pawguard.jpg",
+            "post_reactions": "like, love, care",
+            "post_reactions_text": "138",
+            "post_comments_text": "16 Comments",
+            "comment_1_author": "Comment author",
+            "comment_1_author_verified": false,
+            "comment_1_time": "2h ago",
+            "comment_1_text": "",
+            "comment_2_author": "Comment author",
+            "comment_2_author_verified": false,
+            "comment_2_time": "3h ago",
+            "comment_2_text": ""
+          }
+        },
         "column_zFHChN": {
           "type": "column",
           "settings": {
@@ -504,6 +526,27 @@
             "post_reactions": "like, love, care",
             "post_reactions_text": "43",
             "post_comments_text": "3 Comments",
+            "comment_1_author": "Comment author",
+            "comment_1_author_verified": false,
+            "comment_1_time": "2h ago",
+            "comment_1_text": "",
+            "comment_2_author": "Comment author",
+            "comment_2_author_verified": false,
+            "comment_2_time": "3h ago",
+            "comment_2_text": ""
+          }
+        },
+        "column_nekkAJ": {
+          "type": "column",
+          "settings": {
+            "post_author": "Sanne",
+            "post_author_verified": false,
+            "post_time": "",
+            "post_text": "<p>Sinds we de PawGuard hebben, eindelijk geen hondenharen meer op de achterbank! 😍 Onze teckel ligt heerlijk, de deken is makkelijk te installeren en voelt stevig aan. Echt een aanrader voor hondenbaasjes! 🐾</p>",
+            "post_video": "shopify://files/videos/goede opname pawguard.mov",
+            "post_reactions": "like, love, care",
+            "post_reactions_text": "138",
+            "post_comments_text": "16 Comments",
             "comment_1_author": "Comment author",
             "comment_1_author_verified": false,
             "comment_1_time": "2h ago",
@@ -535,56 +578,13 @@
             "comment_2_time": "3h ago",
             "comment_2_text": ""
           }
-        },
-        "column_ahn9yc": {
-          "type": "column",
-          "settings": {
-            "post_author": "Elisa",
-            "post_author_avatar": "shopify://shop_images/ChatGPT-afbeelding_23_dec_2026_06_30_03-2.png",
-            "post_author_verified": false,
-            "post_time": "",
-            "post_text": "<p>Volgens mij is Hoby helemaal tevreden met zijn nieuwe plekje in de auto! 😂🐾 Lekker mee naar het bos zonder dat mijn achterbank er daarna uitziet als een modderpoel. Heel blij mee! ❤️</p>",
-            "post_image": "shopify://shop_images/review_pawguard.jpg",
-            "post_reactions": "like, love, care",
-            "post_reactions_text": "138",
-            "post_comments_text": "16 Comments",
-            "comment_1_author": "Comment author",
-            "comment_1_author_verified": false,
-            "comment_1_time": "2h ago",
-            "comment_1_text": "",
-            "comment_2_author": "Comment author",
-            "comment_2_author_verified": false,
-            "comment_2_time": "3h ago",
-            "comment_2_text": ""
-          }
-        },
-        "column_nekkAJ": {
-          "type": "column",
-          "settings": {
-            "post_author": "Sanne",
-            "post_author_verified": false,
-            "post_time": "",
-            "post_text": "<p>Sinds we de PawGuard hebben, eindelijk geen hondenharen meer op de achterbank! 😍 Onze teckel ligt heerlijk, de deken is makkelijk te installeren en voelt stevig aan. Echt een aanrader voor hondenbaasjes! 🐾</p>",
-            "post_video": "shopify://files/videos/video review pawguard.mov",
-            "post_reactions": "like, love, care",
-            "post_reactions_text": "138",
-            "post_comments_text": "16 Comments",
-            "comment_1_author": "Comment author",
-            "comment_1_author_verified": false,
-            "comment_1_time": "2h ago",
-            "comment_1_text": "",
-            "comment_2_author": "Comment author",
-            "comment_2_author_verified": false,
-            "comment_2_time": "3h ago",
-            "comment_2_text": ""
-          }
         }
       },
       "block_order": [
-        "column_zFHChN",
-        "column_WM3mEt",
         "column_ahn9yc",
-        "column_nekkAJ"
+        "column_zFHChN",
+        "column_nekkAJ",
+        "column_WM3mEt"
       ],
       "name": "Facebook testimonials",
       "settings": {
