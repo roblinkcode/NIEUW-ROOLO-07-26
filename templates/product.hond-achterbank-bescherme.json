@@ -606,7 +606,7 @@
         "share_label": "Share",
         "padding_top": 20,
         "padding_bottom": 20,
-        "custom_colors_background": "#f3f3f3",
+        "custom_colors_background": "#FFFFFF",
         "custom_gradient_background": "",
         "custom_colors_text": "#2e2a39"
       }
@@ -646,7 +646,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#f8f7f5",
+        "background": "#FFFFFF",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
@@ -726,7 +726,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#ffffff",
+        "background": "#F8F7F5",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
@@ -827,7 +827,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#ffffff",
+        "background": "#F8F7F5",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
