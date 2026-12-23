@@ -748,7 +748,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#f8f7f5",
+        "background": "#ffffff",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
@@ -796,7 +796,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#f8f7f5",
+        "background": "#ffffff",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
@@ -849,7 +849,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#f8f7f5",
+        "background": "#ffffff",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
@@ -1030,7 +1030,7 @@
       ],
       "settings": {
         "visible": true,
-        "background": "#f8f7f5",
+        "background": "#ffffff",
         "foreground": "#171717",
         "accent": "#f58220",
         "accent_text": "#a84700",
