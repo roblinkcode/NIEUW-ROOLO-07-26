@@ -1,0 +1,39 @@
+{% assign t = block.settings %}
+<div class="cn-trust" style="--tile:{{ t.tile }};--stroke:{{ t.stroke }};--pink:{{ t.pink }};color:{{ t.ink }};--trust-size:{{ t.size }}px" {{ block.shopify_attributes }}>
+  {% if t.shipping != blank %}
+    <div>
+      <span aria-hidden="true">
+        {% if t.truck %}
+          {{ t.truck | image_url: width: 76 | image_tag }}
+        {% else %}
+          <svg viewBox="0 0 24 24"><path d="M3 6.5h11v9H3zM14 9h3.2l2.3 2.8v3.7H14z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17.5" cy="17.5" r="1.6"/></svg>
+        {% endif %}
+      </span>
+      {{ t.shipping | escape }}
+    </div>
+  {% endif %}
+  {% if t.returns != blank %}
+    <div>
+      <span aria-hidden="true">
+        {% if t.clock %}
+          {{ t.clock | image_url: width: 76 | image_tag }}
+        {% else %}
+          <svg viewBox="0 0 24 24"><path d="M12 7v5l3 2"/><circle cx="12" cy="12" r="8"/></svg>
+        {% endif %}
+      </span>
+      {{ t.returns | escape }}
+    </div>
+  {% endif %}
+  {% if t.terms contains '[bedrag]' and localization.country.iso_code == 'NL' and cart.currency.iso_code == 'EUR' and shop.enabled_payment_types contains 'klarna' %}
+    <div class="cn-terms" hidden>
+      <span>{% if t.logo %}{{ t.logo | image_url: width: 76 | image_tag }}{% else %}{{ t.brand | escape }}{% endif %}</span>
+      <div>
+        <div aria-live="polite">{{ t.terms | escape | replace: '[bedrag]', '<strong data-part></strong>' }}</div>
+        {% if t.conditions != blank %}<small>{{ t.conditions | escape }}</small>{% endif %}
+      </div>
+    </div>
+    <script type="application/json" class="cn-prices">{
+      {% for variant in product.variants %}"{{ variant.id }}":{{ variant.price | json }}{% unless forloop.last %},{% endunless %}{% endfor %}
+    }</script>
+  {% endif %}
+</div>

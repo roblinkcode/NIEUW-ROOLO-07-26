@@ -23,7 +23,7 @@
             "title_alignment": "left",
             "uppercase_title": false,
             "margin_top": 0,
-            "margin_bottom": 15,
+            "margin_bottom": 6,
             "override": "CozyNest – Knusse Slaapmand"
           }
         },
@@ -39,38 +39,32 @@
             "filled_icon_1": false,
             "icon_2": "check_circle",
             "filled_icon_2": false,
-            "margin_top": 15,
-            "margin_bottom": 15
+            "margin_top": 6,
+            "margin_bottom": 6
           }
         },
         "intro": {
           "type": "intro",
           "settings": {
-            "body": "<p>Geef jouw huisdier een eigen plekje om heerlijk weg te kruipen. De CozyNest combineert een superzachte slaapmand met een knusse overkapping voor optimaal comfort, warmte en geborgenheid.</p>"
+            "body": "<p>Een heerlijk zachte slaapmand voor <strong>warmte, rust en geborgenheid.</strong> Voor honden én katten.</p>"
           }
         },
         "usp0": {
           "type": "usp",
           "settings": {
-            "title": "Heerlijk zacht, warm en comfortabel"
+            "title": "Warm, zacht en geborgen"
           }
         },
         "usp1": {
           "type": "usp",
           "settings": {
-            "title": "Zachte ondersteuning voor kop en nek"
+            "title": "Ondersteuning voor kop en nek"
           }
         },
         "usp2": {
           "type": "usp",
           "settings": {
-            "title": "Beschutte slaapplaats om tot rust te komen"
-          }
-        },
-        "usp3": {
-          "type": "usp",
-          "settings": {
-            "title": "Geschikt voor honden én katten"
+            "title": "Een knusse plek om te ontspannen"
           }
         },
         "44f9cdc2-f4bf-466e-87d5-fb765ad4864a": {
@@ -106,14 +100,14 @@
             "breaks_captions": "Variant 1 caption, Variant 2 caption, Variant 3 caption",
             "breaks_price_texts": "[price], [price], [price]",
             "breaks_compare_price_texts": "[compare_price], [compare_price], [compare_price]",
-            "margin_top": 15,
-            "margin_bottom": 15
+            "margin_top": 6,
+            "margin_bottom": 6
           }
         },
         "size_link": {
           "type": "size_link",
           "settings": {
-            "title": "Bekijk de maattabel"
+            "title": "Maattabel"
           }
         },
         "48b7eaf2-2c4d-4d42-a430-ab9107e675d0": {
@@ -128,7 +122,7 @@
             "preselected": "option_1",
             "display_selected_indicator": true,
             "border_radius": 10,
-            "border_width": 2,
+            "border_width": 1,
             "color_scheme": "accent-2",
             "enable_variant_selectors": true,
             "enable_variant_selectors_on_quantity_of_1": false,
@@ -159,12 +153,12 @@
             "option_2_badge": "",
             "option_2_badge_style": "1",
             "option_2_badge_color": "accent-1",
-            "option_2_label": "2 CozyNests – Bespaar 10%",
+            "option_2_label": "2 CozyNests",
             "option_2_benefit": "",
             "option_2_benefit_position": "top",
             "option_2_benefit_style": "outlined",
             "option_2_benefit_color": "accent-1",
-            "option_2_caption": "",
+            "option_2_caption": "Bespaar 10%",
             "option_2_percentage_off_text": "10",
             "option_2_fixed_amount_off": "",
             "option_2_price_text": "<em><strong>[price]</strong></em>",
@@ -200,8 +194,8 @@
             "option_4_price_text": "<em><strong>[price]</strong></em>",
             "option_4_compare_price": "compare_price",
             "option_4_compare_price_text": "[compare_price]",
-            "margin_top": 15,
-            "margin_bottom": 15
+            "margin_top": 6,
+            "margin_bottom": 6
           }
         },
         "buy_buttons": {
@@ -221,8 +215,8 @@
             "secondary_btn_label": "Buy It Now",
             "secondary_btn_enable_custom_color": false,
             "secondary_btn_custom_color": "#dd1d1d",
-            "margin_top": 24,
-            "margin_bottom": 24
+            "margin_top": 6,
+            "margin_bottom": 6
           }
         },
         "d505cdfe-d5cf-4aff-8e9e-abca6dae66eb": {
@@ -247,10 +241,10 @@
             "desktop_show_price_in_button": false,
             "desktop_transparent_bg": false,
             "mobile_show_image": false,
-            "mobile_show_title": true,
+            "mobile_show_title": false,
             "mobile_rating_stars": false,
             "mobile_show_price": true,
-            "mobile_show_sale_badge": true,
+            "mobile_show_sale_badge": false,
             "mobile_variant_picker": true,
             "mobile_full_button_width": false,
             "mobile_show_price_in_button": false,
@@ -261,14 +255,24 @@
           "type": "payment_badges",
           "settings": {
             "enabled_payment_types": "",
-            "margin_top": 15,
-            "margin_bottom": 15
+            "margin_top": 6,
+            "margin_bottom": 6
           }
         },
         "dispatch": {
           "type": "dispatch",
           "settings": {
             "title": "Vandaag besteld, verzonden vóór [datum]"
+          }
+        },
+        "trust": {
+          "type": "trust",
+          "settings": {
+            "shipping": "Gratis verzending vanaf €20",
+            "returns": "30 dagen retourgarantie",
+            "terms": "Betaal in 3 termijnen van [bedrag]. Rentvrij.",
+            "conditions": "Bij tijdige betaling en na goedkeuring door Klarna. De definitieve bedragen staan in de checkout.",
+            "brand": "Klarna"
           }
         }
       },
@@ -280,14 +284,14 @@
         "usp0",
         "usp1",
         "usp2",
-        "usp3",
         "44f9cdc2-f4bf-466e-87d5-fb765ad4864a",
         "size_link",
         "48b7eaf2-2c4d-4d42-a430-ab9107e675d0",
-        "buy_buttons",
         "dispatch",
+        "buy_buttons",
         "d505cdfe-d5cf-4aff-8e9e-abca6dae66eb",
-        "98db29ee-a7dc-429e-8129-bf71131627da"
+        "98db29ee-a7dc-429e-8129-bf71131627da",
+        "trust"
       ],
       "custom_css": [],
       "settings": {
@@ -338,59 +342,21 @@
         "mobile_padding_top": 0,
         "mobile_padding_bottom": 16,
         "desktop_padding_top": 36,
-        "desktop_padding_bottom": 36
+        "desktop_padding_bottom": 36,
+        "size": 15,
+        "heading": 28
       }
-    },
-    "trust": {
-      "type": "cozynest-benefits",
-      "settings": {
-        "title": "",
-        "top": 12,
-        "bottom": 12,
-        "sub": 15
-      },
-      "blocks": {
-        "item0": {
-          "type": "benefit",
-          "settings": {
-            "icon": "shopify://shop_images/ChatGPT_Image_6_jun_2025__11_54_58-removebg-preview.png",
-            "title": "Gratis Verzending vanaf €20"
-          }
-        },
-        "item1": {
-          "type": "benefit",
-          "settings": {
-            "icon": "shopify://shop_images/ChatGPT_Image_6_jun_2025__12_13_20-removebg-preview.png",
-            "title": "30 Dagen Retourgarantie"
-          }
-        },
-        "item2": {
-          "type": "benefit",
-          "settings": {
-            "icon": "shopify://shop_images/image-removebg-preview.png",
-            "title": "Betaal later met Klarna"
-          }
-        },
-        "item3": {
-          "type": "benefit",
-          "settings": {
-            "icon": "shopify://shop_images/icons8-customer-support-96.png",
-            "title": "24/7 Klantenservice"
-          }
-        }
-      },
-      "block_order": [
-        "item0",
-        "item1",
-        "item2",
-        "item3"
-      ]
     },
     "videos": {
       "type": "cozynest-media",
       "settings": {
         "title": "CozyNest in beeld",
-        "top": 20
+        "top": 20,
+        "thumbs": true,
+        "heading": 24,
+        "bottom": 24,
+        "play": "Video afspelen",
+        "close": "Sluiten"
       },
       "blocks": {
         "item0": {
@@ -423,7 +389,12 @@
       "settings": {
         "title": "Wat maakt de CozyNest zo knus?",
         "bg": "#faf6ef",
-        "card": "#faf6ef"
+        "card": "#faf6ef",
+        "sub": 17,
+        "heading": 26,
+        "size": 15,
+        "top": 30,
+        "bottom": 30
       },
       "blocks": {
         "item0": {
@@ -431,7 +402,7 @@
           "settings": {
             "symbol": "warmte",
             "title": "Warmte & comfort",
-            "body": "<p>De superzachte pluche voering zorgt voor een heerlijk warme en comfortabele slaapplek.</p>"
+            "body": "<p>Superzacht pluche voor een heerlijke, warme slaapplek.</p>"
           }
         },
         "item1": {
@@ -439,23 +410,23 @@
           "settings": {
             "symbol": "huis",
             "title": "Rust & geborgenheid",
-            "body": "<p>Het beschutte ontwerp biedt jouw huisdier een eigen plekje om zich terug te trekken en heerlijk te ontspannen.</p>"
+            "body": "<p>Een knusse, beschutte plek om te ontspannen.</p>"
           }
         },
         "item2": {
           "type": "benefit",
           "settings": {
             "symbol": "mand",
-            "title": "Ondersteunend ontwerp",
-            "body": "<p>De zachte, verhoogde rand biedt een comfortabele ondersteuning voor de kop en nek tijdens het rusten.</p>"
+            "title": "Zachte ondersteuning",
+            "body": "<p>Comfortabele, verhoogde randen voor kop en nek.</p>"
           }
         },
         "item3": {
           "type": "benefit",
           "settings": {
             "symbol": "poot",
-            "title": "Voor honden én katten",
-            "body": "<p>Een heerlijke slaapplaats voor kleine honden, puppy's en katten.</p>"
+            "title": "Honden & katten",
+            "body": "<p>Ideaal voor kleine honden, puppy's en katten.</p>"
           }
         }
       },
@@ -536,52 +507,56 @@
     "comparison": {
       "type": "cozynest-compare",
       "settings": {
-        "title": "Hoe verschilt de CozyNest van een open mand?",
+        "title": "CozyNest of een open mand?",
         "feature": "Kenmerk",
         "own": "CozyNest",
         "other": "Open slaapmand",
-        "bg": "#faf6ef"
+        "bg": "#faf6ef",
+        "heading": 28,
+        "top": 30,
+        "bottom": 30,
+        "size": 15
       },
       "blocks": {
         "item0": {
           "type": "row",
           "settings": {
-            "title": "Beschutte overkapping",
+            "title": "Overkapping",
             "other": "Nee"
           }
         },
         "item1": {
           "type": "row",
           "settings": {
-            "title": "Warm en knus ontwerp",
+            "title": "Warm en knus",
             "other": "Verschilt per model"
           }
         },
         "item2": {
           "type": "row",
           "settings": {
-            "title": "Zachte pluche voering",
+            "title": "Pluche voering",
             "other": "Verschilt per model"
           }
         },
         "item3": {
           "type": "row",
           "settings": {
-            "title": "Ondersteunende verhoogde rand",
+            "title": "Verhoogde steunrand",
             "other": "Verschilt per model"
           }
         },
         "item4": {
           "type": "row",
           "settings": {
-            "title": "Mogelijkheid om eronder te kruipen",
+            "title": "Eronder kruipen",
             "other": "Nee"
           }
         },
         "item5": {
           "type": "row",
           "settings": {
-            "title": "Te gebruiken als open slaapmand",
+            "title": "Open liggen",
             "other": "Ja"
           }
         }
@@ -734,7 +709,6 @@
   },
   "order": [
     "main",
-    "trust",
     "videos",
     "comfort",
     "story0",

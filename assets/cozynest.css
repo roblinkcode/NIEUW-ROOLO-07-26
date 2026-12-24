@@ -9,18 +9,14 @@
 }
 .cn-main .price .main-price { color: var(--cn-ink) }
 .cn-main :is(.product-form__submit,.sticky-atc .button) { --color-button-text: var(--cn-btn) }
-.cn-main .product-form__input--pills { display: flex; flex-wrap: wrap; gap: 6px }
-.cn-main .product-form__input--pills .product-form__label-container { flex-basis: 100% }
-.cn-main .product-form__input--pills input[type=radio] + label { max-width: 100%; white-space: normal; border-radius: 12px }
 .cn-main .cn-badge .jdgm-preview-badge { cursor: pointer }
-.cn-main .cn-intro, .cn-main .cn-usp, .cn-main .cn-link {
+.cn-main .cn-intro, .cn-main .cn-usp {
   font-size: var(--cn-size);
   color: var(--cn-ink);
   line-height: 1.5;
 }
 .cn-main .cn-usp { margin: 5px 0; display: flex; align-items: center; gap: 10px }
-.cn-main .cn-link { margin: 8px 0 18px }
-.cn-main .cn-link a, .cn a { color: var(--cn-accent); text-underline-offset: .2em }
+.cn a { color: var(--cn-accent); text-underline-offset: .2em }
 .cn-icon { display: inline-block; vertical-align: middle; object-fit: contain; width: 22px; height: 22px; flex: none }
 .cn {
   background: var(--cn-bg);
@@ -81,4 +77,77 @@
   .cn-grid h3 { font-size: calc(var(--cn-sub)*.88); hyphens: auto }
   .cn-track { grid-auto-columns: 86%; gap: 12px }
   .cn table :is(th,td) { padding: 12px 4px; font-size: .87em; hyphens: auto }
+}
+
+/* Product details */
+.cn-main .product__info-container > .cn-intro { margin-block: 8px }
+.cn-main .cn-intro, .cn-main .cn-usp { line-height: 1.4 }
+.cn-main .cn-usp { margin-block: 4px; gap: 7px }
+.cn-main .cn-usp .cn-icon { width: 17px; height: 17px }
+.cn-main .cn-dispatch { margin: 6px 0; font-size: 12px; line-height: 1.35 }
+.cn-main .cn-dispatch::before { content: '• '; }
+.cn-main .product-form__label-container { display: flex; justify-content: space-between; align-items: baseline; width: 100% }
+.cn-main .cn-chart { font-size: 13px; color: var(--cn-ink); padding-block: 5px; text-underline-offset: 3px; text-decoration: underline }
+.cn-main .product-form__input--pills .product-form__label-container { flex-basis: 100% }
+.cn-main .product-form__input--pills { display: flex; flex-wrap: wrap; gap: 5px; max-width: none }
+.cn-main .product-form__input--pills input[type=radio] + label {
+  flex: 1 1 0; min-width: 0; white-space: normal; margin: 0; padding: 11px 1px; border-radius: 8px;
+  font-size: clamp(11px,3.35vw,14px); letter-spacing: 0; line-height: 1.25; text-align: center;
+}
+.cn-main .product-form__input--pills .product-form__under-container:empty { display: none }
+.cn-main .quantity-breaks--normal .quantity-breaks-container { row-gap: 6px; grid-template-columns: minmax(0,1fr) }
+.cn-main .quantity-breaks--normal.quantity-breaks--show-indicator .quantity-break {
+  padding: 10px 12px 10px 38px; min-width: 0;
+  --label-font-size: 14px; --price-font-size: 14px; --caption-font-size: 12px; --compare-price-font-size: 11px;
+}
+.cn-main .quantity-break__selector-item { display: grid; grid-template-columns: auto minmax(0,2fr) minmax(0,3fr) }
+.cn-main .quantity-break__selector-item .select { width: 100%; min-width: 0 }
+.cn-main .quantity-break__selector-item .select__select { height: 32px; font-size: 12px; padding-inline: 5px 18px }
+.cn-main .sticky-atc:not(.cn-past), body:has(.cn-modal[open]) .cn-main .sticky-atc { visibility: hidden; pointer-events: none }
+.cn-main .sticky-atc.cn-past { transform: translateY(0); padding-block: 7px calc(7px + env(safe-area-inset-bottom)) }
+.cn-main .sticky-atc__left, .cn-main .sticky-atc__picker--combined { min-width: 0; max-width: 100% }
+.cn-main .sticky-atc__variant-select { text-overflow: ellipsis }
+.cn-main .sticky-atc__left__content { max-width: 100% }
+.cn-main .sticky-atc__button { flex-shrink: 0 }
+.cn-main .sticky-atc .button { font-size: 14px; min-height: 42px }
+.cn-main .cn-trust { display: grid; gap: 8px; margin: 11px 0 15px; font-weight: 500; font-size: var(--trust-size); line-height: 1.3 }
+.cn-trust > div:not([hidden]) { display: flex; align-items: center; gap: 10px; min-height: 32px }
+.cn-trust > div > span { display: grid; place-items: center; flex: 0 0 38px; height: 30px; background: var(--tile); border-radius: 5px }
+.cn-trust svg, .cn-trust img { width: 17px; height: 17px; object-fit: contain; fill: none; stroke: var(--stroke); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round }
+.cn-trust .cn-terms > span { background: var(--pink); color: #111; font-size: 8px; font-weight: 800; letter-spacing: -.2px }
+.cn-terms strong { color: #211b17; font-weight: 800 }
+.cn-terms small { display: block; font-size: .9em; margin-top: 2px }
+
+/* Size guide and video viewer */
+body:has(.cn-modal[open]) { overflow: hidden }
+.cn-modal { margin: auto; padding: 0; width: min(94vw,600px); max-height: 90dvh; border: 0; border-radius: 18px; overscroll-behavior: contain }
+.cn-modal::backdrop { background: #171410a8 }
+.cn-modal form { display: flex; justify-content: end; background: white; margin: 0 }
+.cn-modal button { border: 0; background: transparent; color: #211b17; width: 44px; height: 44px; font-size: 26px; cursor: pointer }
+.cn-chart-content .cn { padding: 0 6% 6% }
+.cn-track { scrollbar-width: none }
+.cn-track::-webkit-scrollbar { display: none }
+.cn-thumbs { grid-auto-flow: row; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(6px,2vw,16px); max-width: 740px; margin: auto; padding: 0 }
+.cn-thumbs article { border-radius: 12px }
+.cn-play { display: block; width: 100%; aspect-ratio: 9/16; position: relative; padding: 0; border: none; background: var(--cn-card); color: white; cursor: pointer }
+.cn-play img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus) }
+.cn-play svg { position: absolute; inset: 0; margin: auto; width: min(42%,48px) }
+.cn-play:focus-visible { outline-offset: -4px }
+.cn-player { width: min(92vw,460px); background: #111 }
+.cn-track .cn-player video { display: block; width: 100%; aspect-ratio: auto; max-height: calc(88dvh - 44px); object-fit: contain }
+.cn-grid article { display: grid; grid-row: span 3; grid-template-rows: subgrid; justify-items: center; align-items: start; padding: 10px; row-gap: 7px }
+.cn-grid :is(h3,p) { margin: 0 }
+.cn-grid h3 { grid-row: 2 }
+.cn-grid .cn-description { grid-row: 3 }
+.cn-grid .cn-icon { width: 36px; height: 36px }
+.cn-compare table :is(th,td) { padding: 10px 6px }
+@media (max-width: 749px) {
+  .cn-main .cn-intro, .cn-main .cn-usp { font-size: calc(var(--cn-size) * .94) }
+  .cn-main .cn-trust { gap: 6px; margin: 9px 0 12px; font-size: calc(var(--trust-size) - .6px); line-height: 1.25 }
+  .cn-trust > div:not([hidden]) { gap: 9px; min-height: 29px }
+  .cn-trust > div > span { flex-basis: 35px; height: 28px }
+  .cn-trust svg { width: 16px; height: 16px }
+  .cn-trust .cn-terms > span { font-size: 7.5px }
+  .cn-grid article { padding: 6px 0; line-height: 1.4 }
+  .cn-compare table :is(th,td) { padding: 8px 3px }
 }

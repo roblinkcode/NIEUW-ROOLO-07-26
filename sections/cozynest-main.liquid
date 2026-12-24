@@ -129,7 +129,7 @@
               <div class="cn-badge">{% render block %}</div>
             {% when 'dispatch' %}
               {% assign ship_date = 'now' | date: '%s' | plus: 86400 | date: '%d-%m' %}
-              <div class="cn-intro" style="color:{{ block.settings.tone }}" {{ block.shopify_attributes }}>
+              <div class="cn-dispatch" style="color:{{ block.settings.tone }}" {{ block.shopify_attributes }}>
                 {{ block.settings.title | escape | replace: '[datum]', ship_date }}
               </div>
             {% when 'intro' %}
@@ -139,10 +139,8 @@
                 {% render 'cozynest-icon', config: block.settings %}
                 {{ block.settings.title | escape }}
               </div>
-            {% when 'size_link' %}
-              <div class="cn-link" {{ block.shopify_attributes }}>
-                <a href="{{ block.settings.link | default: '#cn-sizes' | escape }}">{{ block.settings.title | escape }}</a>
-              </div>
+            {% when 'trust' %}
+              {% render 'cozynest-trust', block: block, product: product %}
             {%- when 'title' -%}
               <div class="product__title" {{ block.shopify_attributes }} style="--margin-top: {{ block.settings.margin_top | divided_by: 10.0 }}rem;--margin-bottom: {{ block.settings.margin_bottom | divided_by: 10.0 }}rem;">
                 <h1 class="{{ block.settings.text_size }}{% if block.settings.uppercase_title %} product-title--uppercase{% endif %}{% if block.settings.title_alignment == 'center' %} center{% endif %}">
@@ -489,7 +487,15 @@
                 </div>
               </sticky-atc>
             {%- when 'variant_picker' -%}
+              {% assign chart = section.blocks | where: 'type', 'size_link' | first %}
+              {% capture chart_link %}
+                {% if chart %}
+                  <a class="cn-chart" href="{{ chart.settings.link | default: '#cn-sizes' | escape }}" {{ chart.shopify_attributes }}>{{ chart.settings.title | escape }}</a>
+                {% endif %}
+              {% endcapture %}
               {% render 'product-variant-picker',
+                sizing_chart_append: 'option_2_label_container',
+                sizing_chart_html: chart_link,
                 product: product,
                 block: block,
                 product_form_id: product_form_id,
@@ -530,6 +536,12 @@
           {% render 'icon-arrow' %}
         </a>
       </product-info>
+      {% if chart and chart.settings.link == blank %}
+        <dialog class="cn-modal cn-chart-modal" aria-label="{{ chart.settings.title | escape }}">
+          <form method="dialog"><button aria-label="{{ chart.settings.close | escape }}">×</button></form>
+          <div class="cn-chart-content"></div>
+        </dialog>
+      {% endif %}
     </div>
     {%- if section.settings.media_position == 'right' -%}
       {% comment %} Duplicate gallery to display after product content on tablet/desktop breakpoint {% endcomment %}
@@ -2952,6 +2964,12 @@
           "type": "url",
           "id": "link",
           "label": "Andere bestemming"
+        },
+        {
+          "type": "text",
+          "id": "close",
+          "label": "Sluitknop",
+          "default": "Sluiten"
         }
       ]
     },
@@ -2970,6 +2988,87 @@
           "id": "tone",
           "label": "Tekstkleur",
           "default": "#23674a"
+        }
+      ]
+    },
+    {
+      "type": "trust",
+      "name": "Service en Klarna",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "shipping",
+          "label": "Verzending"
+        },
+        {
+          "type": "text",
+          "id": "returns",
+          "label": "Retouren"
+        },
+        {
+          "type": "text",
+          "id": "terms",
+          "label": "Termijntekst met [bedrag]"
+        },
+        {
+          "type": "text",
+          "id": "conditions",
+          "label": "Toelichting bij termijn"
+        },
+        {
+          "type": "text",
+          "id": "brand",
+          "label": "Betaallogo"
+        },
+        {
+          "type": "image_picker",
+          "id": "truck",
+          "label": "Verzendicoon"
+        },
+        {
+          "type": "image_picker",
+          "id": "clock",
+          "label": "Retouricoon"
+        },
+        {
+          "type": "image_picker",
+          "id": "logo",
+          "label": "Betaalicoon"
+        },
+        {
+          "type": "color",
+          "id": "ink",
+          "label": "Tekst",
+          "default": "#342b25"
+        },
+        {
+          "type": "color",
+          "id": "tile",
+          "label": "Icoonvlak",
+          "default": "#f4ebdd"
+        },
+        {
+          "type": "color",
+          "id": "stroke",
+          "label": "Icoon",
+          "default": "#4a382c"
+        },
+        {
+          "type": "color",
+          "id": "pink",
+          "label": "Betaalvlak",
+          "default": "#ffb3c7"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Tekstgrootte",
+          "min": 11,
+          "max": 18,
+          "step": 0.1,
+          "unit": "px",
+          "default": 12.8
         }
       ]
     }

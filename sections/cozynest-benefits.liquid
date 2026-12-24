@@ -9,7 +9,7 @@
         <article {{ block.shopify_attributes }}>
           {% render 'cozynest-icon', config: block.settings %}
           <h3>{{ block.settings.title | escape }}</h3>
-          {{ block.settings.body }}
+          <div class="cn-description">{{ block.settings.body }}</div>
         </article>
       {% endfor %}
     </div>
