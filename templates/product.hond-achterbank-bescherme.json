@@ -955,6 +955,48 @@
             "caption_3": ""
           }
         },
+        "question_cG6Kyf": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Is PawGuard geschikt voor grote honden?",
+            "body": "<p>Absoluut! PawGuard bedekt de volledige achterbank en is geschikt voor zowel kleine als grote honden, van een teckel tot een golden retriever.</p>",
+            "show_colors": false,
+            "show_image_1": true,
+            "image_1_alt": "",
+            "image_1_fallback": "none",
+            "caption_1": "",
+            "show_image_2": true,
+            "image_2_alt": "",
+            "image_2_fallback": "none",
+            "caption_2": "",
+            "show_image_3": true,
+            "image_3_alt": "",
+            "image_3_fallback": "none",
+            "caption_3": ""
+          }
+        },
+        "question_RkCYRf": {
+          "type": "question",
+          "settings": {
+            "visible": true,
+            "title": "Is PawGuard moeilijk te installeren?",
+            "body": "<p>Nee, PawGuard is binnen enkele minuten geïnstalleerd, zonder gereedschap. Bevestig de verstelbare banden rond de hoofdsteunen, vouw de beschermer uit en je bent klaar!</p>",
+            "show_colors": false,
+            "show_image_1": true,
+            "image_1_alt": "",
+            "image_1_fallback": "none",
+            "caption_1": "",
+            "show_image_2": true,
+            "image_2_alt": "",
+            "image_2_fallback": "none",
+            "caption_2": "",
+            "show_image_3": true,
+            "image_3_alt": "",
+            "image_3_fallback": "none",
+            "caption_3": ""
+          }
+        },
         "faq_5": {
           "type": "question",
           "settings": {
@@ -1024,6 +1066,8 @@
         "faq_2",
         "faq_3",
         "faq_4",
+        "question_cG6Kyf",
+        "question_RkCYRf",
         "faq_5",
         "faq_6",
         "faq_7"
