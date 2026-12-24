@@ -876,7 +876,7 @@
           "settings": {
             "visible": true,
             "title": "Is PawGuard waterdicht?",
-            "body": "<p>Ja. De leverancier omschrijft PawGuard als een waterdichte achterbankbeschermer. De Oxford-stof beschermt je bekleding tegen vocht, natte poten en modder. Neem vuil na gebruik af en laat de beschermer goed drogen.</p>",
+            "body": "<p>Ja! PawGuard is gemaakt van waterdichte Oxford-stof en beschermt je achterbank tegen vocht, natte hondenpoten, modder en gemorste vloeistoffen.</p>",
             "show_colors": false,
             "show_image_1": true,
             "image_1_alt": "",
@@ -897,7 +897,7 @@
           "settings": {
             "visible": true,
             "title": "Past PawGuard in iedere auto?",
-            "body": "<p>PawGuard is ontworpen voor vrijwel alle gangbare auto’s, van compacte stadsauto tot stationwagen en SUV. De flexibele vorm en verstelbare banden maken de pasvorm eenvoudig aanpasbaar. Afmetingen: ca. 137 × 147 cm. Controleer bij een afwijkende achterbankindeling voor de zekerheid de afmetingen.</p>",
+            "body": "<p>PawGuard heeft een universeel ontwerp en is geschikt voor de meeste personenauto’s, waaronder hatchbacks, sedans, stationwagens en SUV’s. Dankzij de verstelbare bevestigingsbanden is de pasvorm eenvoudig aan te passen.<br/><br/>De beschermer is 137 cm breed en heeft een totale uitgevouwen lengte van 147 cm.</p>",
             "show_colors": false,
             "show_image_1": true,
             "image_1_alt": "",
@@ -918,7 +918,7 @@
           "settings": {
             "visible": true,
             "title": "Welke delen van de auto worden beschermd?",
-            "body": "<p>PawGuard bedekt de zitting en rugleuning van de achterbank. De zijflappen helpen de zijkanten te beschermen tegen vuil en krassen.</p>",
+            "body": "<p>PawGuard beschermt de zitting, rugleuning en zijkanten van je achterbank. De extra zijflappen beschermen ook de deurpanelen tegen vuil en krassen.</p>",
             "show_colors": false,
             "show_image_1": true,
             "image_1_alt": "",
@@ -939,7 +939,7 @@
           "settings": {
             "visible": true,
             "title": "Hoe maak ik PawGuard schoon?",
-            "body": "<p>Verwijder losse haren en vuil met een stofzuiger of kledingroller. Neem de stof af met een vochtige doek en laat volledig drogen. Volg het onderhoudslabel; machinewas is niet bevestigd.</p>",
+            "body": "<p>Heel eenvoudig! Verwijder hondenharen met een stofzuiger of kledingroller en neem vuil en modder af met een vochtige doek. Laat de beschermer vervolgens goed drogen.</p>",
             "show_colors": false,
             "show_image_1": true,
             "image_1_alt": "",
@@ -981,7 +981,7 @@
           "settings": {
             "visible": true,
             "title": "Kan ik de autogordels blijven gebruiken?",
-            "body": "<p>De beschermer heeft gordelopeningen. Controleer of die aansluiten op jouw auto. PawGuard vervangt geen veiligheidstuig of autogordel voor je hond.</p>",
+            "body": "<p>Ja! Dankzij de geïntegreerde gordelopeningen blijven de gordels toegankelijk. Je kunt hierdoor ook een apart veiligheidstuigje met autogordelbevestiging voor je hond gebruiken.</p>",
             "show_colors": false,
             "show_image_1": true,
             "image_1_alt": "",
@@ -1002,7 +1002,7 @@
           "settings": {
             "visible": true,
             "title": "Hoe zit het met verzending en retourneren?",
-            "body": "<p><a href=\"/policies/shipping-policy\">Bekijk ons verzendbeleid</a>. <a href=\"/policies/refund-policy\">Lees de voorwaarden voor retourneren</a>. Neem bij vragen <a href=\"/pages/contact\">contact met ons op</a>.</p>",
+            "body": "<p>Je profiteert van gratis verzending en 30 dagen retourgarantie. Heb je vragen over je bestelling? Onze klantenservice helpt je graag verder!</p>",
             "show_colors": false,
             "show_image_1": true,
             "image_1_alt": "",
