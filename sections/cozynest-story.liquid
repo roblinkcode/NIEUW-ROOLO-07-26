@@ -1,0 +1,205 @@
+{{ 'cozynest.css' | asset_url | stylesheet_tag }}
+{% assign s = section.settings %}
+<div class="cn cn-story" style="--cn-bg:{{ s.bg }};--cn-ink:{{ s.ink }};--cn-accent:{{ s.accent }};--cn-size:{{ s.size }}px;--cn-heading:{{ s.heading }}px;--cn-top:{{ s.top }}px;--cn-bottom:{{ s.bottom }}px;--cn-card:{{ s.card | default: s.bg }}">
+  <div class="cn-inner">
+    <div class="cn-story-grid cn-{{ s.side }}">
+      <div class="cn-pictures">
+        {% for block in section.blocks %}
+          {% assign b = block.settings %}
+          {% assign index = b.index | minus: 1 %}
+          {% assign picture = b.image | default: product.images[index] %}
+          <div {{ block.shopify_attributes }} style="--focus:{{ b.position }}">
+            {% if b.video != blank %}
+              {{ b.video | video_tag: controls: true, preload: 'none', image_size: '960x' }}
+            {% elsif picture != blank %}
+              {{ picture | image_url: width: 1300 | image_tag: loading: 'lazy', widths: '360,540,720,960,1300', sizes: '(max-width: 749px) 94vw, 48vw' }}
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+      <div>
+    {% if s.title != blank %}<h2>{{ s.title | escape }}</h2>{% endif %}
+    {% if s.body != blank %}<div class="cn-copy">{{ s.body }}</div>{% endif %}
+        {% if s.button != blank and s.link != blank %}<a class="cn-button" style="background:{{ s.fill }};color:{{ s.label_color }}" href="{{ s.link | escape }}">{{ s.button | escape }}</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CozyNest · Beeld en tekst",
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titel"
+    },
+    {
+      "type": "richtext",
+      "id": "body",
+      "label": "Tekst"
+    },
+    {
+      "type": "color",
+      "id": "bg",
+      "label": "Achtergrond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "ink",
+      "label": "Tekst",
+      "default": "#23201d"
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "Accent",
+      "default": "#23674a"
+    },
+    {
+      "type": "range",
+      "id": "heading",
+      "label": "Titelgrootte",
+      "min": 18,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "size",
+      "label": "Tekstgrootte",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "top",
+      "label": "Ruimte boven",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "bottom",
+      "label": "Ruimte onder",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "select",
+      "id": "side",
+      "label": "Afbeeldingen",
+      "options": [
+        {
+          "value": "links",
+          "label": "Links"
+        },
+        {
+          "value": "rechts",
+          "label": "Rechts"
+        }
+      ],
+      "default": "links"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Knoptekst"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Knoplink"
+    },
+    {
+      "type": "color",
+      "id": "fill",
+      "label": "Knop",
+      "default": "#febe01"
+    },
+    {
+      "type": "color",
+      "id": "label_color",
+      "label": "Knoptekst",
+      "default": "#111111"
+    }
+  ],
+  "presets": [
+    {
+      "name": "CozyNest · Beeld en tekst"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "picture",
+      "name": "Beeld",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Afbeelding"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video"
+        },
+        {
+          "type": "range",
+          "id": "index",
+          "label": "Productfoto bij leeg beeld",
+          "min": 1,
+          "max": 20,
+          "default": 1
+        },
+        {
+          "type": "select",
+          "id": "position",
+          "label": "Beelduitsnede",
+          "options": [
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "top",
+              "label": "Top"
+            },
+            {
+              "value": "bottom",
+              "label": "Bottom"
+            },
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "default": "center"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

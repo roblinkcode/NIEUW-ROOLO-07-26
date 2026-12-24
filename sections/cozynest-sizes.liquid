@@ -1,0 +1,167 @@
+{{ 'cozynest.css' | asset_url | stylesheet_tag }}
+{% assign s = section.settings %}
+<div class="cn cn-sizes" style="--cn-bg:{{ s.bg }};--cn-ink:{{ s.ink }};--cn-accent:{{ s.accent }};--cn-size:{{ s.size }}px;--cn-heading:{{ s.heading }}px;--cn-top:{{ s.top }}px;--cn-bottom:{{ s.bottom }}px;--cn-card:{{ s.card | default: s.bg }}">
+  <div class="cn-inner">
+    <div id="cn-sizes">
+    {% if s.title != blank %}<h2>{{ s.title | escape }}</h2>{% endif %}
+    {% if s.body != blank %}<div class="cn-copy">{{ s.body }}</div>{% endif %}
+      {% assign index = s.option | minus: 1 %}
+      {% assign option = product.options_with_values[index] %}
+      {% if option %}
+        <table>
+          <thead><tr><th>{{ s.label | default: option.name | escape }}</th><th>{{ s.dimension | escape }}</th></tr></thead>
+          <tbody>
+            {% for value in option.values %}
+              {% assign option_name = value | append: '' %}
+              {% assign parts = option_name | split: ' - ' %}
+              {% assign override = nil %}
+              {% for block in section.blocks %}
+                {% if block.settings.title == option_name %}
+                  {% assign override = block %}
+                  {% break %}
+                {% endif %}
+              {% endfor %}
+              <tr {{ override.shopify_attributes }}>
+                <th scope="row">{{ override.settings.label | default: parts.first | escape }}</th>
+                <td>{{ override.settings.dimension | default: parts[1] | escape }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CozyNest · Maattabel",
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titel"
+    },
+    {
+      "type": "richtext",
+      "id": "body",
+      "label": "Tekst"
+    },
+    {
+      "type": "color",
+      "id": "bg",
+      "label": "Achtergrond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "ink",
+      "label": "Tekst",
+      "default": "#23201d"
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "Accent",
+      "default": "#23674a"
+    },
+    {
+      "type": "range",
+      "id": "heading",
+      "label": "Titelgrootte",
+      "min": 18,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "size",
+      "label": "Tekstgrootte",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "top",
+      "label": "Ruimte boven",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "bottom",
+      "label": "Ruimte onder",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "option",
+      "label": "Maatoptie in Shopify",
+      "min": 1,
+      "max": 3,
+      "default": 2
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Maatkolom"
+    },
+    {
+      "type": "text",
+      "id": "dimension",
+      "label": "Afmetingen"
+    },
+    {
+      "type": "color",
+      "id": "card",
+      "label": "Kaartkleur",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "CozyNest · Maattabel"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "measurement",
+      "name": "Maattekst aanpassen",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Exacte maatoptie uit Shopify"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Weergavenaam"
+        },
+        {
+          "type": "text",
+          "id": "dimension",
+          "label": "Afmetingen"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,180 @@
+{{ 'cozynest.css' | asset_url | stylesheet_tag }}
+{% assign s = section.settings %}
+<div class="cn cn-benefits" style="--cn-bg:{{ s.bg }};--cn-ink:{{ s.ink }};--cn-accent:{{ s.accent }};--cn-size:{{ s.size }}px;--cn-heading:{{ s.heading }}px;--cn-top:{{ s.top }}px;--cn-bottom:{{ s.bottom }}px;--cn-card:{{ s.card | default: s.bg }}">
+  <div class="cn-inner">
+    {% if s.title != blank %}<h2>{{ s.title | escape }}</h2>{% endif %}
+    {% if s.body != blank %}<div class="cn-copy">{{ s.body }}</div>{% endif %}
+    <div class="cn-grid" style="--cn-sub:{{ s.sub }}px">
+      {% for block in section.blocks %}
+        <article {{ block.shopify_attributes }}>
+          {% render 'cozynest-icon', config: block.settings %}
+          <h3>{{ block.settings.title | escape }}</h3>
+          {{ block.settings.body }}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CozyNest · Voordelen",
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titel"
+    },
+    {
+      "type": "richtext",
+      "id": "body",
+      "label": "Tekst"
+    },
+    {
+      "type": "color",
+      "id": "bg",
+      "label": "Achtergrond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "ink",
+      "label": "Tekst",
+      "default": "#23201d"
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "Accent",
+      "default": "#23674a"
+    },
+    {
+      "type": "range",
+      "id": "heading",
+      "label": "Titelgrootte",
+      "min": 18,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "size",
+      "label": "Tekstgrootte",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "top",
+      "label": "Ruimte boven",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "bottom",
+      "label": "Ruimte onder",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "sub",
+      "label": "Kaarttitel",
+      "min": 12,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 19
+    },
+    {
+      "type": "color",
+      "id": "card",
+      "label": "Kaartkleur",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "CozyNest · Voordelen"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Voordeel",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Titel"
+        },
+        {
+          "type": "richtext",
+          "id": "body",
+          "label": "Tekst"
+        },
+        {
+          "type": "select",
+          "id": "symbol",
+          "label": "Icoon",
+          "options": [
+            {
+              "value": "check",
+              "label": "Check"
+            },
+            {
+              "value": "warmte",
+              "label": "Warmte"
+            },
+            {
+              "value": "huis",
+              "label": "Huis"
+            },
+            {
+              "value": "mand",
+              "label": "Mand"
+            },
+            {
+              "value": "poot",
+              "label": "Poot"
+            },
+            {
+              "value": "geen",
+              "label": "Geen"
+            }
+          ],
+          "default": "check"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Eigen icoon"
+        },
+        {
+          "type": "color",
+          "id": "tone",
+          "label": "Icoonkleur",
+          "default": "#23674a"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

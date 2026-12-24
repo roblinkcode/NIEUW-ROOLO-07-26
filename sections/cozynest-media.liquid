@@ -1,0 +1,180 @@
+{{ 'cozynest.css' | asset_url | stylesheet_tag }}
+{% assign s = section.settings %}
+<div class="cn cn-media" style="--cn-bg:{{ s.bg }};--cn-ink:{{ s.ink }};--cn-accent:{{ s.accent }};--cn-size:{{ s.size }}px;--cn-heading:{{ s.heading }}px;--cn-top:{{ s.top }}px;--cn-bottom:{{ s.bottom }}px;--cn-card:{{ s.card | default: s.bg }}">
+  <div class="cn-inner">
+    {% if s.title != blank %}<h2>{{ s.title | escape }}</h2>{% endif %}
+    {% if s.body != blank %}<div class="cn-copy">{{ s.body }}</div>{% endif %}
+    <div class="cn-track" tabindex="0" role="region" aria-label="{{ s.title | escape }}">
+      {% for block in section.blocks %}
+        {% assign b = block.settings %}
+        <article {{ block.shopify_attributes }} style="--focus:{{ b.position }}">
+          {% if b.video != blank %}
+            {{ b.video | video_tag: controls: true, preload: 'none', image_size: '720x', class: 'cn-media-item' }}
+          {% elsif b.image != blank %}
+            {{ b.image | image_url: width: 900 | image_tag: loading: 'lazy', class: 'cn-media-item' }}
+          {% endif %}
+          {% if b.title != blank or b.avatar != blank %}
+            <strong>
+              {% if b.avatar != blank %}{{ b.avatar | image_url: width: 96 | image_tag: loading: 'lazy' }}{% endif %}
+              {{ b.title | escape }}
+            </strong>
+          {% endif %}
+          {{ b.body }}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CozyNest · Community",
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titel"
+    },
+    {
+      "type": "richtext",
+      "id": "body",
+      "label": "Tekst"
+    },
+    {
+      "type": "color",
+      "id": "bg",
+      "label": "Achtergrond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "ink",
+      "label": "Tekst",
+      "default": "#23201d"
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "Accent",
+      "default": "#23674a"
+    },
+    {
+      "type": "range",
+      "id": "heading",
+      "label": "Titelgrootte",
+      "min": 18,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "size",
+      "label": "Tekstgrootte",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "top",
+      "label": "Ruimte boven",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "bottom",
+      "label": "Ruimte onder",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "color",
+      "id": "card",
+      "label": "Kaartkleur",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "CozyNest · Community"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "media",
+      "name": "Communitykaart",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Afbeelding"
+        },
+        {
+          "type": "select",
+          "id": "position",
+          "label": "Beelduitsnede",
+          "options": [
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "top",
+              "label": "Top"
+            },
+            {
+              "value": "bottom",
+              "label": "Bottom"
+            },
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "default": "center"
+        },
+        {
+          "type": "image_picker",
+          "id": "avatar",
+          "label": "Profielfoto"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Naam"
+        },
+        {
+          "type": "richtext",
+          "id": "body",
+          "label": "Tekst"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

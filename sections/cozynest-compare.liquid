@@ -1,0 +1,199 @@
+{{ 'cozynest.css' | asset_url | stylesheet_tag }}
+{% assign s = section.settings %}
+<div class="cn cn-compare" style="--cn-bg:{{ s.bg }};--cn-ink:{{ s.ink }};--cn-accent:{{ s.accent }};--cn-size:{{ s.size }}px;--cn-heading:{{ s.heading }}px;--cn-top:{{ s.top }}px;--cn-bottom:{{ s.bottom }}px;--cn-card:{{ s.card | default: s.bg }}">
+  <div class="cn-inner">
+    {% if s.title != blank %}<h2>{{ s.title | escape }}</h2>{% endif %}
+    {% if s.body != blank %}<div class="cn-copy">{{ s.body }}</div>{% endif %}
+    <table>
+      <thead><tr><th>{{ s.feature | escape }}</th><th>{{ s.own | escape }}</th><th>{{ s.other | escape }}</th></tr></thead>
+      <tbody>
+        {% for block in section.blocks %}
+          <tr {{ block.shopify_attributes }}>
+            <th scope="row">{{ block.settings.title | escape }}</th>
+            <td><span class="visually-hidden">{{ s.present | escape }}</span>{% render 'cozynest-icon', config: block.settings %}{{ block.settings.value | escape }}</td>
+            <td>{{ block.settings.other | escape }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "CozyNest · Vergelijking",
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "present",
+      "label": "Vinkje voor schermlezers",
+      "default": "Ja"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titel"
+    },
+    {
+      "type": "richtext",
+      "id": "body",
+      "label": "Tekst"
+    },
+    {
+      "type": "color",
+      "id": "bg",
+      "label": "Achtergrond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "ink",
+      "label": "Tekst",
+      "default": "#23201d"
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "Accent",
+      "default": "#23674a"
+    },
+    {
+      "type": "range",
+      "id": "heading",
+      "label": "Titelgrootte",
+      "min": 18,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "size",
+      "label": "Tekstgrootte",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "top",
+      "label": "Ruimte boven",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "bottom",
+      "label": "Ruimte onder",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "text",
+      "id": "feature",
+      "label": "Eigenschap"
+    },
+    {
+      "type": "text",
+      "id": "own",
+      "label": "Product"
+    },
+    {
+      "type": "text",
+      "id": "other",
+      "label": "Alternatief"
+    },
+    {
+      "type": "color",
+      "id": "card",
+      "label": "Kaartkleur",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "CozyNest · Vergelijking"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Vergelijkingsrij",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Titel"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Product"
+        },
+        {
+          "type": "text",
+          "id": "other",
+          "label": "Alternatief"
+        },
+        {
+          "type": "select",
+          "id": "symbol",
+          "label": "Icoon",
+          "options": [
+            {
+              "value": "check",
+              "label": "Check"
+            },
+            {
+              "value": "warmte",
+              "label": "Warmte"
+            },
+            {
+              "value": "huis",
+              "label": "Huis"
+            },
+            {
+              "value": "mand",
+              "label": "Mand"
+            },
+            {
+              "value": "poot",
+              "label": "Poot"
+            },
+            {
+              "value": "geen",
+              "label": "Geen"
+            }
+          ],
+          "default": "check"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Eigen icoon"
+        },
+        {
+          "type": "color",
+          "id": "tone",
+          "label": "Icoonkleur",
+          "default": "#23674a"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

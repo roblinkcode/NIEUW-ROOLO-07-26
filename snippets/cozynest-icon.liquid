@@ -1,0 +1,19 @@
+{% if config.icon != blank %}
+  {{ config.icon | image_url: width: 120 | image_tag: loading: 'lazy', class: 'cn-icon' }}
+{% elsif config.symbol != 'geen' %}
+  <svg class="cn-icon" style="color:{{ config.tone }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    {% case config.symbol %}
+      {% when 'warmte' %}
+        <path d="M5 18C0 12 10 10 5 5M12 18C7 12 17 10 12 3M19 18C14 12 24 10 19 5M3 21H21"/>
+      {% when 'huis' %}
+        <path d="M2 11L12 3L22 11M5 9V21H19V9M12 18C3 12 11 10 12 13C13 10 21 12 12 18Z"/>
+      {% when 'mand' %}
+        <path d="M4 13V9Q4 5 8 5H16Q20 5 20 9V13M2 13Q2 10 6 12Q12 16 18 12Q22 10 22 13L20 19H4Z"/>
+      {% when 'poot' %}
+        <circle cx="4" cy="10" r="2"/><circle cx="9" cy="5" r="2"/><circle cx="15" cy="5" r="2"/><circle cx="20" cy="10" r="2"/>
+        <path d="M6 16Q12 5 18 16Q21 23 12 20Q3 23 6 16Z"/>
+      {% else %}
+        <path d="M4 12L9 17L20 6" stroke-width="2.5"/>
+    {% endcase %}
+  </svg>
+{% endif %}
