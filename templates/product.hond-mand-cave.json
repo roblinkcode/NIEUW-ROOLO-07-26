@@ -442,8 +442,8 @@
       "settings": {
         "title": "Kruipt jouw huisdier ook altijd onder de dekens?",
         "body": "<p>Veel honden en katten zoeken graag een warm en beschut plekje op. Met de CozyNest geef je jouw huisdier een eigen knus nestje waarin het heerlijk kan wegkruipen, ontspannen en slapen.</p>",
-        "side": "links",
-        "bg": "#ffffff"
+        "side": "rechts",
+        "bg": "#faf6ef"
       },
       "blocks": {
         "item0": {
@@ -462,8 +462,8 @@
       "settings": {
         "title": "Zacht comfort van kop tot staart",
         "body": "<p>De zachte vulling en verhoogde randen zorgen voor een comfortabele ligplek. Jouw huisdier kan zijn kop en nek heerlijk laten rusten op de zachte rand, terwijl het zich nestelt in de warme pluche voering.</p>",
-        "side": "rechts",
-        "bg": "#faf6ef"
+        "side": "links",
+        "bg": "#ffffff"
       },
       "blocks": {
         "item0": {
@@ -767,9 +767,9 @@
     "main",
     "videos",
     "comfort",
+    "story2",
     "story0",
     "story1",
-    "story2",
     "comparison",
     "sizes",
     "community",
