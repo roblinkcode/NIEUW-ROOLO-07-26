@@ -19,17 +19,18 @@
         "title": {
           "type": "title",
           "settings": {
+            "override": "CozyNest – Knusse Slaapmand",
             "text_size": "h2",
             "title_alignment": "left",
             "uppercase_title": false,
             "margin_top": 0,
-            "margin_bottom": 6,
-            "override": "CozyNest – Knusse Slaapmand"
+            "margin_bottom": 6
           }
         },
         "price": {
           "type": "price",
           "settings": {
+            "layout": "price_first",
             "price_color": "accent-1",
             "compare_price_color": "text",
             "displayed_badge": "none",
@@ -52,19 +53,25 @@
         "usp0": {
           "type": "usp",
           "settings": {
-            "title": "Warm, zacht en geborgen"
+            "title": "Warm, zacht en geborgen",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         },
         "usp1": {
           "type": "usp",
           "settings": {
-            "title": "Ondersteuning voor kop en nek"
+            "title": "Ondersteuning voor kop en nek",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         },
         "usp2": {
           "type": "usp",
           "settings": {
-            "title": "Een knusse plek om te ontspannen"
+            "title": "Een knusse plek om te ontspannen",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         },
         "44f9cdc2-f4bf-466e-87d5-fb765ad4864a": {
@@ -107,7 +114,9 @@
         "size_link": {
           "type": "size_link",
           "settings": {
-            "title": "Maattabel"
+            "title": "Maattabel",
+            "link": "",
+            "close": "Sluiten"
           }
         },
         "48b7eaf2-2c4d-4d42-a430-ab9107e675d0": {
@@ -134,6 +143,7 @@
             "image_width": 70,
             "space_images": true,
             "vertical_images_position": "top",
+            "vertical_prices_layout": "vertical",
             "option_1_quantity": 1,
             "option_1_badge": "",
             "option_1_badge_style": "1",
@@ -198,6 +208,13 @@
             "margin_bottom": 6
           }
         },
+        "dispatch": {
+          "type": "dispatch",
+          "settings": {
+            "title": "Vandaag besteld, verzonden vóór [datum]",
+            "tone": "#23674a"
+          }
+        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -259,12 +276,6 @@
             "margin_bottom": 6
           }
         },
-        "dispatch": {
-          "type": "dispatch",
-          "settings": {
-            "title": "Vandaag besteld, verzonden vóór [datum]"
-          }
-        },
         "trust": {
           "type": "trust",
           "settings": {
@@ -272,7 +283,12 @@
             "returns": "30 dagen retourgarantie",
             "terms": "Betaal in 3 termijnen van [bedrag]. Rentvrij.",
             "conditions": "Bij tijdige betaling en na goedkeuring door Klarna. De definitieve bedragen staan in de checkout.",
-            "brand": "Klarna"
+            "brand": "Klarna",
+            "ink": "#342b25",
+            "tile": "#f4ebdd",
+            "stroke": "#4a382c",
+            "pink": "#ffb3c7",
+            "size": 12.8
           }
         }
       },
@@ -343,38 +359,42 @@
         "mobile_padding_bottom": 16,
         "desktop_padding_top": 36,
         "desktop_padding_bottom": 36,
+        "bg": "#ffffff",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 28,
         "size": 15,
-        "heading": 28
+        "button_text": "#111111"
       }
     },
     "videos": {
       "type": "cozynest-media",
-      "settings": {
-        "title": "CozyNest in beeld",
-        "top": 20,
-        "thumbs": true,
-        "heading": 24,
-        "bottom": 24,
-        "play": "Video afspelen",
-        "close": "Sluiten"
-      },
       "blocks": {
         "item0": {
           "type": "media",
           "settings": {
-            "video": "shopify://files/videos/Watch Perfect! on Amazon Live.mp4"
+            "video": "shopify://files/videos/Watch Perfect! on Amazon Live.mp4",
+            "position": "center",
+            "title": "",
+            "body": ""
           }
         },
         "item1": {
           "type": "media",
           "settings": {
-            "video": "shopify://files/videos/Watch Best bed for a chihuahua on Amazon Live.mp4"
+            "video": "shopify://files/videos/Watch Best bed for a chihuahua on Amazon Live.mp4",
+            "position": "center",
+            "title": "",
+            "body": ""
           }
         },
         "item2": {
           "type": "media",
           "settings": {
-            "video": "shopify://files/videos/Watch Dog Beds for Small Dogs on Amazon Live.mp4"
+            "video": "shopify://files/videos/Watch Dog Beds for Small Dogs on Amazon Live.mp4",
+            "position": "center",
+            "title": "",
+            "body": ""
           }
         }
       },
@@ -382,51 +402,60 @@
         "item0",
         "item1",
         "item2"
-      ]
+      ],
+      "settings": {
+        "title": "CozyNest in beeld",
+        "body": "",
+        "bg": "#ffffff",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 24,
+        "size": 16,
+        "top": 20,
+        "bottom": 24,
+        "card": "#ffffff",
+        "thumbs": true,
+        "play": "Video afspelen",
+        "close": "Sluiten"
+      }
     },
     "comfort": {
       "type": "cozynest-benefits",
-      "settings": {
-        "title": "Wat maakt de CozyNest zo knus?",
-        "bg": "#faf6ef",
-        "card": "#faf6ef",
-        "sub": 17,
-        "heading": 26,
-        "size": 15,
-        "top": 30,
-        "bottom": 30
-      },
       "blocks": {
         "item0": {
           "type": "benefit",
           "settings": {
-            "symbol": "warmte",
             "title": "Warmte & comfort",
-            "body": "<p>Superzacht pluche voor een heerlijke, warme slaapplek.</p>"
+            "body": "<p>Superzacht pluche voor een heerlijke, warme slaapplek.</p>",
+            "symbol": "warmte",
+            "tone": "#23674a"
           }
         },
         "item1": {
           "type": "benefit",
           "settings": {
-            "symbol": "huis",
             "title": "Rust & geborgenheid",
-            "body": "<p>Een knusse, beschutte plek om te ontspannen.</p>"
+            "body": "<p>Een knusse, beschutte plek om te ontspannen.</p>",
+            "symbol": "huis",
+            "tone": "#23674a"
           }
         },
         "item2": {
           "type": "benefit",
           "settings": {
-            "symbol": "mand",
             "title": "Zachte ondersteuning",
-            "body": "<p>Comfortabele, verhoogde randen voor kop en nek.</p>"
+            "body": "<p>Comfortabele, verhoogde randen voor kop en nek.</p>",
+            "symbol": "mand",
+            "tone": "#23674a"
           }
         },
         "item3": {
           "type": "benefit",
           "settings": {
-            "symbol": "poot",
             "title": "Honden & katten",
-            "body": "<p>Ideaal voor kleine honden, puppy's en katten.</p>"
+            "body": "<p>Ideaal voor kleine honden, puppy's en katten.</p>",
+            "symbol": "poot",
+            "tone": "#23674a"
           }
         }
       },
@@ -435,129 +464,187 @@
         "item1",
         "item2",
         "item3"
-      ]
-    },
-    "story0": {
-      "type": "cozynest-story",
+      ],
       "settings": {
-        "title": "Kruipt jouw huisdier ook altijd onder de dekens?",
-        "body": "<p>Veel honden en katten zoeken graag een warm en beschut plekje op. Met de CozyNest geef je jouw huisdier een eigen knus nestje waarin het heerlijk kan wegkruipen, ontspannen en slapen.</p>",
-        "side": "rechts",
-        "bg": "#faf6ef"
-      },
-      "blocks": {
-        "item0": {
-          "type": "picture",
-          "settings": {
-            "image": "shopify://shop_images/Ontwerp_zonder_titel_25.png"
-          }
-        }
-      },
-      "block_order": [
-        "item0"
-      ]
-    },
-    "story1": {
-      "type": "cozynest-story",
-      "settings": {
-        "title": "Zacht comfort van kop tot staart",
-        "body": "<p>De zachte vulling en verhoogde randen zorgen voor een comfortabele ligplek. Jouw huisdier kan zijn kop en nek heerlijk laten rusten op de zachte rand, terwijl het zich nestelt in de warme pluche voering.</p>",
-        "side": "links",
-        "bg": "#ffffff"
-      },
-      "blocks": {
-        "item0": {
-          "type": "picture",
-          "settings": {
-            "image": "shopify://shop_images/ChatGPT_Image_7_jan_2026_15_32_40.png"
-          }
-        }
-      },
-      "block_order": [
-        "item0"
-      ]
+        "title": "Wat maakt de CozyNest zo knus?",
+        "body": "",
+        "bg": "#faf6ef",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 26,
+        "size": 15,
+        "top": 30,
+        "bottom": 30,
+        "sub": 17,
+        "card": "#faf6ef"
+      }
     },
     "story2": {
       "type": "cozynest-story",
-      "settings": {
-        "title": "Eén CozyNest, twee manieren om te slapen",
-        "body": "<p>Heerlijk wegkruipen onder de zachte overkapping of lekker bovenop liggen? De CozyNest geeft jouw huisdier de vrijheid om zelf zijn favoriete slaaphouding te kiezen.</p>",
-        "side": "links",
-        "bg": "#ffffff"
-      },
       "blocks": {
         "item0": {
           "type": "picture",
           "settings": {
-            "index": 2
+            "image": "shopify://shop_images/01A_Onder_de_overkapping.jpg",
+            "index": 2,
+            "position": "center"
           }
         },
         "item1": {
           "type": "picture",
           "settings": {
-            "index": 3
+            "image": "shopify://shop_images/01B_Bovenop_de_mand.jpg",
+            "index": 3,
+            "position": "center"
           }
         }
       },
       "block_order": [
         "item0",
         "item1"
-      ]
+      ],
+      "settings": {
+        "title": "Eén CozyNest, twee manieren om te slapen",
+        "body": "<p>Heerlijk wegkruipen onder de zachte overkapping of lekker bovenop liggen? De CozyNest geeft jouw huisdier de vrijheid om zelf zijn favoriete slaaphouding te kiezen.</p>",
+        "bg": "#ffffff",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 34,
+        "size": 16,
+        "top": 48,
+        "bottom": 48,
+        "side": "links",
+        "button": "",
+        "link": "",
+        "fill": "#febe01",
+        "label_color": "#111111"
+      }
+    },
+    "story0": {
+      "type": "cozynest-story",
+      "blocks": {
+        "item0": {
+          "type": "picture",
+          "settings": {
+            "image": "shopify://shop_images/Ontwerp_zonder_titel_25.png",
+            "index": 1,
+            "position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "item0"
+      ],
+      "settings": {
+        "title": "Kruipt jouw huisdier ook altijd onder de dekens?",
+        "body": "<p>Veel honden en katten zoeken graag een warm en beschut plekje op. Met de CozyNest geef je jouw huisdier een eigen knus nestje waarin het heerlijk kan wegkruipen, ontspannen en slapen.</p>",
+        "bg": "#faf6ef",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 34,
+        "size": 16,
+        "top": 48,
+        "bottom": 48,
+        "side": "rechts",
+        "button": "",
+        "link": "",
+        "fill": "#febe01",
+        "label_color": "#111111"
+      }
+    },
+    "story1": {
+      "type": "cozynest-story",
+      "blocks": {
+        "item0": {
+          "type": "picture",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_7_jan_2026_15_32_40.png",
+            "index": 1,
+            "position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "item0"
+      ],
+      "settings": {
+        "title": "Zacht comfort van kop tot staart",
+        "body": "<p>De zachte vulling en verhoogde randen zorgen voor een comfortabele ligplek. Jouw huisdier kan zijn kop en nek heerlijk laten rusten op de zachte rand, terwijl het zich nestelt in de warme pluche voering.</p>",
+        "bg": "#ffffff",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 34,
+        "size": 16,
+        "top": 48,
+        "bottom": 48,
+        "side": "links",
+        "button": "",
+        "link": "",
+        "fill": "#febe01",
+        "label_color": "#111111"
+      }
     },
     "comparison": {
       "type": "cozynest-compare",
-      "settings": {
-        "title": "CozyNest of een open mand?",
-        "feature": "Kenmerk",
-        "own": "CozyNest",
-        "other": "Open slaapmand",
-        "bg": "#faf6ef",
-        "heading": 28,
-        "top": 30,
-        "bottom": 30,
-        "size": 15
-      },
       "blocks": {
         "item0": {
           "type": "row",
           "settings": {
             "title": "Overkapping",
-            "other": "Nee"
+            "value": "",
+            "other": "Nee",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         },
         "item1": {
           "type": "row",
           "settings": {
             "title": "Warm en knus",
-            "other": "Verschilt per model"
+            "value": "",
+            "other": "Verschilt per model",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         },
         "item2": {
           "type": "row",
           "settings": {
             "title": "Pluche voering",
-            "other": "Verschilt per model"
+            "value": "",
+            "other": "Verschilt per model",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         },
         "item3": {
           "type": "row",
           "settings": {
             "title": "Verhoogde steunrand",
-            "other": "Verschilt per model"
+            "value": "",
+            "other": "Verschilt per model",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         },
         "item4": {
           "type": "row",
           "settings": {
             "title": "Eronder kruipen",
-            "other": "Nee"
+            "value": "",
+            "other": "Nee",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         },
         "item5": {
           "type": "row",
           "settings": {
             "title": "Open liggen",
-            "other": "Ja"
+            "value": "",
+            "other": "Ja",
+            "symbol": "check",
+            "tone": "#23674a"
           }
         }
       },
@@ -568,20 +655,26 @@
         "item3",
         "item4",
         "item5"
-      ]
+      ],
+      "settings": {
+        "present": "Ja",
+        "title": "CozyNest of een open mand?",
+        "body": "",
+        "bg": "#faf6ef",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 28,
+        "size": 15,
+        "top": 30,
+        "bottom": 30,
+        "feature": "Kenmerk",
+        "own": "CozyNest",
+        "other": "Open slaapmand",
+        "card": "#ffffff"
+      }
     },
     "sizes": {
       "type": "cozynest-sizes",
-      "settings": {
-        "title": "Maattabel CozyNest",
-        "label": "Maat",
-        "dimension": "Diameter",
-        "example": "Voorbeeld huisdier",
-        "body": "<p>De diameter is de totale buitenmaat van de mand. De afgebeelde dieren zijn uitsluitend voorbeelden.</p>",
-        "heading": 26,
-        "size": 15,
-        "card": "#faf6ef"
-      },
       "blocks": {
         "s": {
           "type": "measurement",
@@ -633,19 +726,32 @@
         "m",
         "l",
         "xl"
-      ]
+      ],
+      "settings": {
+        "title": "Maattabel CozyNest",
+        "body": "<p>De diameter is de totale buitenmaat van de mand. De afgebeelde dieren zijn uitsluitend voorbeelden.</p>",
+        "bg": "#ffffff",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 26,
+        "size": 15,
+        "top": 48,
+        "bottom": 48,
+        "label": "Maat",
+        "dimension": "Diameter",
+        "card": "#faf6ef",
+        "example": "Voorbeeld huisdier",
+        "pet_size": 58
+      }
     },
     "community": {
       "type": "cozynest-media",
-      "settings": {
-        "title": "Bij jullie thuis",
-        "bg": "#faf6ef"
-      },
       "blocks": {
         "item0": {
           "type": "media",
           "settings": {
             "image": "shopify://shop_images/review_c170ac88-ee80-4c3e-8839-9a8810e595dd.jpg",
+            "position": "center",
             "avatar": "shopify://shop_images/Scherm_afbeelding_2025-10-01_om_22.37.21.png",
             "title": "Lisa",
             "body": "<p>Ik heb de Knuffelgrot gekocht voor onze pup, hij past perfect en blijft er heerlijk warm in.</p><p>Zeker nu in de herfst is het ideaal om lekker knus te liggen! 🐾</p>"
@@ -655,6 +761,7 @@
           "type": "media",
           "settings": {
             "image": "shopify://shop_images/review_kat.jpg",
+            "position": "center",
             "avatar": "shopify://shop_images/Scherm_afbeelding_2025-10-01_om_22.44.44.png",
             "title": "Bjorn",
             "body": "<p>Mijn katten hebben het eindelijk niet meer koud tijdens het slapen! </p><p>De stof is superzacht en houdt hun echt heerlijk warm.<br/><br/>#Knuffelgrot #Roolo</p>"
@@ -664,6 +771,7 @@
           "type": "media",
           "settings": {
             "image": "shopify://shop_images/kat_review.jpg",
+            "position": "center",
             "avatar": "shopify://shop_images/Scherm_afbeelding_2025-10-01_om_22.28.12.png",
             "title": "Julia",
             "body": "<p>Ik twijfelde eerst over de maat, maar hij past perfect!</p><p>Ziet er zó schattig uit en is super makkelijk neer te zetten. </p>"
@@ -674,13 +782,25 @@
         "item0",
         "item1",
         "item2"
-      ]
+      ],
+      "settings": {
+        "title": "Bij jullie thuis",
+        "body": "",
+        "bg": "#faf6ef",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 34,
+        "size": 16,
+        "top": 48,
+        "bottom": 48,
+        "card": "#ffffff",
+        "thumbs": false,
+        "play": "Video afspelen",
+        "close": "Sluiten"
+      }
     },
     "faq": {
       "type": "cozynest-faq",
-      "settings": {
-        "title": "Veelgestelde vragen"
-      },
       "blocks": {
         "item0": {
           "type": "question",
@@ -740,7 +860,19 @@
         "item4",
         "item5",
         "item6"
-      ]
+      ],
+      "settings": {
+        "title": "Veelgestelde vragen",
+        "body": "",
+        "bg": "#ffffff",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 34,
+        "size": 16,
+        "top": 48,
+        "bottom": 48,
+        "toggle": "+"
+      }
     },
     "1694520940915c1b12": {
       "type": "cozynest-reviews",
@@ -759,7 +891,15 @@
         "0eb9aa84-d0ef-49a2-bc40-9002dcad3f09"
       ],
       "settings": {
-        "title": "Klantbeoordelingen"
+        "title": "Klantbeoordelingen",
+        "body": "",
+        "bg": "#ffffff",
+        "ink": "#23201d",
+        "accent": "#23674a",
+        "heading": 34,
+        "size": 16,
+        "top": 48,
+        "bottom": 48
       }
     }
   },
