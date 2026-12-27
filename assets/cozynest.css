@@ -158,7 +158,13 @@ body:has(.cn-modal[open]) { overflow: hidden }
 .cn-sizes table :is(th,td) { padding: 5px 3px; vertical-align: middle; text-align: center }
 .cn-sizes table thead th { padding-block: 9px; font-size: .92em; hyphens: none }
 .cn-sizes table tbody th { font-weight: 700 }
-.cn-sizes .cn-pets { display: flex; justify-content: center; align-items: end; gap: 2px }
+.cn-sizes .cn-pets { display: flex; justify-content: center; align-items: flex-end; gap: 0 }
+/* Compensate for transparent padding only on the original image pairs. */
+.cn-pets:has(> [src*="cozynest-pet-s.png"] + [src*="cozynest-pet-chihuahua.png"]) { --cn-left: 28%; --cn-right: -20% }
+.cn-pets:has(> [src*="cozynest-pet-m.png"] + [src*="cozynest-pet-pom.png"]) { --cn-left: 16%; --cn-right: -22% }
+.cn-pets:has(> [src*="cozynest-pet-cat.png"] + [src*="cozynest-pet-dachshund.png"]) { --cn-left: 23%; --cn-right: -20% }
+.cn-pets > .cn-pet:first-child:not(:only-child) { translate: var(--cn-left, 0) 0 }
+.cn-pets > .cn-pet:last-child:not(:only-child) { translate: var(--cn-right, 0) 0 }
 .cn-sizes .cn-pet {
   display: block;
   width: min(var(--cn-pet-size), calc(50% - 1px));
