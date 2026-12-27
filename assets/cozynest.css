@@ -151,3 +151,28 @@ body:has(.cn-modal[open]) { overflow: hidden }
   .cn-grid article { padding: 6px 0; line-height: 1.4 }
   .cn-compare table :is(th,td) { padding: 8px 3px }
 }
+
+/* Shared by the inline size guide and its dialog copy. */
+.cn-sizes table th:first-child { width: 19%; text-align: center }
+.cn-sizes table th:nth-child(2) { width: 31% }
+.cn-sizes table :is(th,td) { padding: 5px 3px; vertical-align: middle; text-align: center }
+.cn-sizes table thead th { padding-block: 9px; font-size: .92em; hyphens: none }
+.cn-sizes table tbody th { font-weight: 700 }
+.cn-sizes .cn-pets { display: flex; justify-content: center; align-items: end; gap: 2px }
+.cn-sizes .cn-pet {
+  display: block;
+  width: min(var(--cn-pet-size), calc(50% - 1px));
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center bottom;
+}
+.cn-sizes .cn-pet:only-child { width: min(var(--cn-pet-size), 100%) }
+.cn-sizes .cn-copy { margin: 14px auto 0; font-size: .9em; line-height: 1.45 }
+.cn-chart-modal { width: min(94vw,480px) }
+.cn-chart-modal h2 { margin-bottom: 12px }
+@media (max-width: 749px) {
+  .cn-sizes table tbody :is(th,td) { font-size: 1em; padding-block: 4px }
+  .cn-sizes table thead th { font-size: min(.9em,4vw) }
+}

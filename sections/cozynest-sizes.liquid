@@ -2,33 +2,51 @@
 {% assign s = section.settings %}
 <div class="cn cn-sizes" style="--cn-bg:{{ s.bg }};--cn-ink:{{ s.ink }};--cn-accent:{{ s.accent }};--cn-size:{{ s.size }}px;--cn-heading:{{ s.heading }}px;--cn-top:{{ s.top }}px;--cn-bottom:{{ s.bottom }}px;--cn-card:{{ s.card | default: s.bg }}">
   <div class="cn-inner">
-    <div id="cn-sizes">
-    {% if s.title != blank %}<h2>{{ s.title | escape }}</h2>{% endif %}
-    {% if s.body != blank %}<div class="cn-copy">{{ s.body }}</div>{% endif %}
-      {% assign index = s.option | minus: 1 %}
-      {% assign option = product.options_with_values[index] %}
-      {% if option %}
-        <table>
-          <thead><tr><th>{{ s.label | default: option.name | escape }}</th><th>{{ s.dimension | escape }}</th></tr></thead>
-          <tbody>
-            {% for value in option.values %}
-              {% assign option_name = value | append: '' %}
-              {% assign parts = option_name | split: ' - ' %}
-              {% assign override = nil %}
-              {% for block in section.blocks %}
-                {% if block.settings.title == option_name %}
-                  {% assign override = block %}
-                  {% break %}
-                {% endif %}
-              {% endfor %}
-              <tr {{ override.shopify_attributes }}>
-                <th scope="row">{{ override.settings.label | default: parts.first | escape }}</th>
-                <td>{{ override.settings.dimension | default: parts[1] | escape }}</td>
-              </tr>
-            {% endfor %}
-          </tbody>
-        </table>
-      {% endif %}
+    <div id="cn-sizes" style="--cn-pet-size:{{ s.pet_size }}px">
+      {% if s.title != blank %}<h2>{{ s.title | escape }}</h2>{% endif %}
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">{{ s.label | escape }}</th>
+            <th scope="col">{{ s.dimension | escape }}</th>
+            <th scope="col">{{ s.example | escape }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for block in section.blocks %}
+            {% assign row = block.settings %}
+            <tr {{ block.shopify_attributes }}>
+              <th scope="row">{{ row.title | escape }}</th>
+              <td>{{ row.dimension | escape }}</td>
+              <td>
+                <div class="cn-pets">
+                  {% for slot in (1..2) %}
+                    {% liquid
+                      if slot == 1
+                        assign photo = row.pet
+                        assign fallback = row.example
+                        assign description = row.alt
+                      else
+                        assign photo = row.pet_2
+                        assign fallback = row.example_2
+                        assign description = row.alt_2
+                      endif
+                    %}
+                    {% if photo != blank %}
+                      {% assign description = photo.alt | default: description %}
+                      {{ photo | image_url: width: 240 | image_tag: loading: 'lazy', class: 'cn-pet', alt: description }}
+                    {% elsif fallback != blank and fallback != 'none' %}
+                      {% assign source = 'cozynest-pet-' | append: fallback | append: '.png' %}
+                      <img class="cn-pet" src="{{ source | asset_url }}" width="240" height="240" loading="lazy" alt="{{ description | escape }}">
+                    {% endif %}
+                  {% endfor %}
+                </div>
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% if s.body != blank %}<div class="cn-copy">{{ s.body }}</div>{% endif %}
     </div>
   </div>
 </div>
@@ -111,14 +129,6 @@
       "default": 48
     },
     {
-      "type": "range",
-      "id": "option",
-      "label": "Maatoptie in Shopify",
-      "min": 1,
-      "max": 3,
-      "default": 2
-    },
-    {
       "type": "text",
       "id": "label",
       "label": "Maatkolom"
@@ -133,32 +143,217 @@
       "id": "card",
       "label": "Kaartkleur",
       "default": "#ffffff"
+    },
+    {
+      "type": "text",
+      "id": "example",
+      "label": "Derde kolom",
+      "default": "Voorbeeld huisdier"
+    },
+    {
+      "type": "range",
+      "id": "pet_size",
+      "label": "Afbeeldingsgrootte",
+      "min": 36,
+      "max": 104,
+      "step": 2,
+      "unit": "px",
+      "default": 58
     }
   ],
   "presets": [
     {
-      "name": "CozyNest · Maattabel"
+      "name": "CozyNest · Maattabel",
+      "settings": {
+        "title": "Maattabel CozyNest",
+        "label": "Maat",
+        "dimension": "Diameter",
+        "example": "Voorbeeld huisdier",
+        "body": "<p>De diameter is de totale buitenmaat van de mand. De afgebeelde dieren zijn uitsluitend voorbeelden.</p>",
+        "heading": 26,
+        "size": 15,
+        "card": "#faf6ef"
+      },
+      "blocks": [
+        {
+          "type": "measurement",
+          "settings": {
+            "title": "S",
+            "dimension": "40 cm",
+            "example": "s",
+            "alt": "Kitten",
+            "example_2": "chihuahua",
+            "alt_2": "Kleine hond"
+          }
+        },
+        {
+          "type": "measurement",
+          "settings": {
+            "title": "M",
+            "dimension": "50 cm",
+            "example": "m",
+            "alt": "Volwassen kat",
+            "example_2": "pom",
+            "alt_2": "Kleine hond"
+          }
+        },
+        {
+          "type": "measurement",
+          "settings": {
+            "title": "L",
+            "dimension": "60 cm",
+            "example": "cat",
+            "alt": "Grote kat",
+            "example_2": "dachshund",
+            "alt_2": "Kleine hond"
+          }
+        },
+        {
+          "type": "measurement",
+          "settings": {
+            "title": "XL",
+            "dimension": "70 cm",
+            "example": "doodle",
+            "alt": "Middelgrote abrikooskleurige hond",
+            "example_2": "none",
+            "alt_2": ""
+          }
+        }
+      ]
     }
   ],
   "blocks": [
     {
       "type": "measurement",
-      "name": "Maattekst aanpassen",
+      "name": "Maat en huisdier",
       "settings": [
         {
           "type": "text",
           "id": "title",
-          "label": "Exacte maatoptie uit Shopify"
-        },
-        {
-          "type": "text",
-          "id": "label",
-          "label": "Weergavenaam"
+          "label": "Maat"
         },
         {
           "type": "text",
           "id": "dimension",
-          "label": "Afmetingen"
+          "label": "Diameter"
+        },
+        {
+          "type": "image_picker",
+          "id": "pet",
+          "label": "Afbeelding 1"
+        },
+        {
+          "type": "select",
+          "id": "example",
+          "label": "Standaardbeeld 1",
+          "default": "none",
+          "options": [
+            {
+              "value": "none",
+              "label": "Geen"
+            },
+            {
+              "value": "s",
+              "label": "Kitten"
+            },
+            {
+              "value": "m",
+              "label": "Volwassen kat"
+            },
+            {
+              "value": "cat",
+              "label": "Grote kat"
+            },
+            {
+              "value": "chihuahua",
+              "label": "Chihuahua"
+            },
+            {
+              "value": "pom",
+              "label": "Pomeriaan"
+            },
+            {
+              "value": "dachshund",
+              "label": "Teckel"
+            },
+            {
+              "value": "doodle",
+              "label": "Abrikooskleurige doodle"
+            },
+            {
+              "value": "l",
+              "label": "Puppy"
+            },
+            {
+              "value": "xl",
+              "label": "Bruine hond"
+            }
+          ],
+          "info": "Wordt getoond als de afbeeldingskiezer leeg is. Kies Geen om het weg te laten."
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Alternatieve tekst 1"
+        },
+        {
+          "type": "image_picker",
+          "id": "pet_2",
+          "label": "Afbeelding 2 (optioneel)"
+        },
+        {
+          "type": "select",
+          "id": "example_2",
+          "label": "Standaardbeeld 2",
+          "default": "none",
+          "options": [
+            {
+              "value": "none",
+              "label": "Geen"
+            },
+            {
+              "value": "s",
+              "label": "Kitten"
+            },
+            {
+              "value": "m",
+              "label": "Volwassen kat"
+            },
+            {
+              "value": "cat",
+              "label": "Grote kat"
+            },
+            {
+              "value": "chihuahua",
+              "label": "Chihuahua"
+            },
+            {
+              "value": "pom",
+              "label": "Pomeriaan"
+            },
+            {
+              "value": "dachshund",
+              "label": "Teckel"
+            },
+            {
+              "value": "doodle",
+              "label": "Abrikooskleurige doodle"
+            },
+            {
+              "value": "l",
+              "label": "Puppy"
+            },
+            {
+              "value": "xl",
+              "label": "Bruine hond"
+            }
+          ],
+          "info": "Wordt getoond als de afbeeldingskiezer leeg is. Kies Geen om het weg te laten."
+        },
+        {
+          "type": "text",
+          "id": "alt_2",
+          "label": "Alternatieve tekst 2"
         }
       ]
     }

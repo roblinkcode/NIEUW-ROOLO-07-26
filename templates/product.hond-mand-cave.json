@@ -573,11 +573,67 @@
     "sizes": {
       "type": "cozynest-sizes",
       "settings": {
-        "title": "Welke maat past bij jouw huisdier?",
+        "title": "Maattabel CozyNest",
         "label": "Maat",
-        "dimension": "Afmetingen",
-        "body": "<p>Meet hoeveel ruimte je huisdier inneemt als het ontspannen ligt. Vergelijk die lengte met de diameter van de mand. Twijfel je tussen twee maten? Kies dan de grotere.</p>"
-      }
+        "dimension": "Diameter",
+        "example": "Voorbeeld huisdier",
+        "body": "<p>De diameter is de totale buitenmaat van de mand. De afgebeelde dieren zijn uitsluitend voorbeelden.</p>",
+        "heading": 26,
+        "size": 15,
+        "card": "#faf6ef"
+      },
+      "blocks": {
+        "s": {
+          "type": "measurement",
+          "settings": {
+            "title": "S",
+            "dimension": "40 cm",
+            "example": "s",
+            "alt": "Kitten",
+            "example_2": "chihuahua",
+            "alt_2": "Kleine hond"
+          }
+        },
+        "m": {
+          "type": "measurement",
+          "settings": {
+            "title": "M",
+            "dimension": "50 cm",
+            "example": "m",
+            "alt": "Volwassen kat",
+            "example_2": "pom",
+            "alt_2": "Kleine hond"
+          }
+        },
+        "l": {
+          "type": "measurement",
+          "settings": {
+            "title": "L",
+            "dimension": "60 cm",
+            "example": "cat",
+            "alt": "Grote kat",
+            "example_2": "dachshund",
+            "alt_2": "Kleine hond"
+          }
+        },
+        "xl": {
+          "type": "measurement",
+          "settings": {
+            "title": "XL",
+            "dimension": "70 cm",
+            "example": "doodle",
+            "alt": "Middelgrote abrikooskleurige hond",
+            "example_2": "none",
+            "alt_2": ""
+          }
+        }
+      },
+      "block_order": [
+        "s",
+        "m",
+        "l",
+        "xl"
+      ]
     },
     "community": {
       "type": "cozynest-media",
